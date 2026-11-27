@@ -1,0 +1,10 @@
+=== tasks/bad_task.md ===
+[ OK ] objetivo: presente
+[ OK ] escopo: presente
+[FAIL] restrições: ausente ou vazio
+[FAIL] aceitação: ausente ou vazio
+[WARN] entrega: ausente ou vazio
+[WARN] escopo: não cita arquivos nem pastas
+[WARN] vago: linha 2: termos vagos 'arrume', 'melhore', 'tudo'
+
+Resumo: 2 OK, 3 WARN, 2 FAIL

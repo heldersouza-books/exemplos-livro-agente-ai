@@ -1,0 +1,8 @@
+=== tasks/good_task.md ===
+[ OK ] objetivo: presente
+[ OK ] escopo: presente
+[ OK ] restrições: presente
+[ OK ] aceitação: presente
+[ OK ] entrega: presente
+
+Resumo: 5 OK, 0 WARN, 0 FAIL

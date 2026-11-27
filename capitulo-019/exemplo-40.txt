@@ -1,0 +1,3 @@
+[PASS] list_about
+[PASS] read_about
+[PASS] refuses_hidden

@@ -1,0 +1,1 @@
+Remove-Item Env:AGENT_DRY_RUN

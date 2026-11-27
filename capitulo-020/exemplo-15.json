@@ -1,0 +1,8 @@
+{
+  "ferramentas": {
+    "list_files": "allow",
+    "read_file": "allow",
+    "create_note": "dry_run"
+  },
+  "padrao": "dry_run"
+}

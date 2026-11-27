@@ -1,0 +1,1 @@
+python check_diff.py --allow calc.py

@@ -1,0 +1,19 @@
+# secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+
+# agent runtime data
+logs/*
+!logs/.gitkeep
+workspace/*
+!workspace/.gitkeep
+
+# operating system noise
+.DS_Store
+Thumbs.db

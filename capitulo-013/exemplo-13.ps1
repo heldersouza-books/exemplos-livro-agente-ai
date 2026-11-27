@@ -1,0 +1,1 @@
+(Get-Content agent.py | Measure-Object -Line).Lines

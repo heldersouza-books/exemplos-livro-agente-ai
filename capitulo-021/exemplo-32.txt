@@ -1,0 +1,2 @@
+O documento 'about.md' descreve um pipeline de ingestão e busca sobre
+documentos locais (about.md:0).

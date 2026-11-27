@@ -1,0 +1,2 @@
+[WRITE] gravar resumo de 412 chars? [s/N] y
+reports/triagem-20250110-083012Z.md

@@ -1,0 +1,1 @@
+    json_mode = getattr(args, "json", False)

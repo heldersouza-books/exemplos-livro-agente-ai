@@ -1,0 +1,9 @@
+{
+  "_help": "Preços em USD por 1.000.000 de tokens. Atualize com o preço do seu provedor.",
+  "_source": "preencha com a fonte e a data",
+  "_updated": "AAAA-MM-DD",
+  "models": {
+    "llama3.2:3b": {"input_per_mtok": 0.0, "output_per_mtok": 0.0, "local": true},
+    "gpt-4o-mini-2024-07-18": {"input_per_mtok": 0.15, "output_per_mtok": 0.60}
+  }
+}

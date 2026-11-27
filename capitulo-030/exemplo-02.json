@@ -1,0 +1,8 @@
+{
+  "padrao": "deny",
+  "ferramentas": {
+    "read_file": "allow",
+    "list_files": "allow",
+    "search_text": "allow"
+  }
+}

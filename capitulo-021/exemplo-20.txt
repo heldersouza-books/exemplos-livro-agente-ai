@@ -1,0 +1,14 @@
+[Service]
+Type=oneshot
+WorkingDirectory=%h/cap20_projetos
+EnvironmentFile=%h/cap20_projetos/agent.env
+ExecStart=%h/cap20_projetos/.venv/bin/python daily_report.py \
+  --policy %h/cap20_projetos/policy_logtriage.json \
+  --env-file %h/cap20_projetos/agent.env \
+  --log-dir %h/cap20_projetos/logs \
+  --task "Faça a triagem dos logs e grave o resumo." \
+  --max-seconds 240
+ExecStartPost=/bin/bash -lc '%h/cap20_projetos/.venv/bin/python \
+  %h/cap20_projetos/rotate_logs.py %h/cap20_projetos/logs --max-days 30 --keep 60'
+SuccessExitStatus=0 2
+ReadWritePaths=%h/cap20_projetos/workspace %h/cap20_projetos/logs

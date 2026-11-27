@@ -1,0 +1,6 @@
+# Agent Lab
+
+Projeto-base dos exemplos do livro.
+
+Ative `.venv`, configure os valores em `.env` e execute `python scripts/check_env.py`.
+Os dados de trabalho ficam em `workspace/`; os registros ficam em `logs/`.

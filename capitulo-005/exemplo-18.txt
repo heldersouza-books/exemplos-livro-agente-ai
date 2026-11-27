@@ -1,0 +1,15 @@
+=== Sistema operacional ===
+Microsoft Windows [VERSÃO] (compilação [BUILD])
+
+=== Ferramentas ===
+[ OK ] python     Python [VERSÃO]
+[ OK ] git        git version [VERSÃO]
+[ OK ] winget     [VERSÃO]
+[INFO] pwsh       não instalado (opcional)
+[INFO] node       não instalado (opcional)
+
+=== WSL ===
+  NAME      STATE           VERSION
+* Ubuntu    [ESTADO]         2
+
+=== Política de execução de scripts ===

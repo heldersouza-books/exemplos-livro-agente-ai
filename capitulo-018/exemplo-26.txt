@@ -1,0 +1,1 @@
+python -m unittest -v test_guards test_hardening test_capability_audit test_scan_secrets test_probe

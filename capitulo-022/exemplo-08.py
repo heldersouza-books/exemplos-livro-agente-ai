@@ -1,0 +1,13 @@
+    from approval import confirm_write
+
+    def tool_apply_plan(decisoes_json: str) -> str:
+        try:
+            decisoes = json.loads(decisoes_json)
+            assert isinstance(decisoes, list)
+        except (json.JSONDecodeError, AssertionError):
+            return "ERROR: 'decisoes_json' precisa ser uma lista JSON."
+        preview = preview_plan(decisoes, cfg)
+        mode = guard._policy_for("apply_plan")
+        if not confirm_write(mode, f"[WRITE] Aplicar plano?\n{preview}"):
+            return "denied by human"
+        return json.dumps(apply_plan(decisoes, cfg), ensure_ascii=False)

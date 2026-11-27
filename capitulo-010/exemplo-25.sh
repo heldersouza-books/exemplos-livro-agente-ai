@@ -1,0 +1,1 @@
+tail -n 12 logs/agent_log.jsonl

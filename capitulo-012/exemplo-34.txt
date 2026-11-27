@@ -1,0 +1,10 @@
+=== Arquivos ===
+[INFO] CONTEXTO.md: 864 caracteres, 19 linhas, ~247 tokens (3% da janela)
+
+=== Conteúdo ===
+[ OK ] CONTEXTO.md: 8 itens de lista, comando e critério de pronto presentes
+
+=== Orçamento ===
+[ OK ] total: ~247 tokens de 8192 (3%; aviso acima de 15%)
+
+Resumo: 2 OK, 0 WARN, 0 FAIL

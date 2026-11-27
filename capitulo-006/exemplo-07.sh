@@ -1,0 +1,1 @@
+sudo pacman -Syu --needed python python-pip git curl

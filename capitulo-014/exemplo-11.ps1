@@ -1,0 +1,1 @@
+(Get-Content agent.py).Count; (Get-Content tools.py).Count

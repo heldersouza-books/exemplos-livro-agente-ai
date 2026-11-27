@@ -1,0 +1,2 @@
+python -m unittest -v test_rag test_kb_tools
+python -m unittest -v test_tool_calling

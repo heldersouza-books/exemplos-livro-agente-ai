@@ -1,0 +1,2 @@
+python check_citations.py answers/good_answer.txt --workspace workspace
+python check_citations.py answers/hallucinated_answer.txt --workspace workspace

@@ -1,0 +1,3 @@
+.gitignore:2:.env   .env
+.gitignore:7:.venv/ .venv
+.gitignore:18:.DS_Store .DS_Store

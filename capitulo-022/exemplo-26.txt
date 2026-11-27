@@ -1,0 +1,16 @@
+<key>ProgramArguments</key>
+<array>
+  <string>/bin/zsh</string>
+  <string>-c</string>
+  <string>.venv/bin/python stack_watch.py snap --label weekly &amp;&amp; .venv/bin/python stack_watch.py diff</string>
+</array>
+<key>WorkingDirectory</key>
+<string>/Users/VOCE/cap21_continuar</string>
+<key>StartCalendarInterval</key>
+<dict>
+  <key>Weekday</key><integer>1</integer>
+  <key>Hour</key><integer>8</integer>
+  <key>Minute</key><integer>0</integer>
+</dict>
+<key>StandardOutPath</key>
+<string>/Users/VOCE/cap21_continuar/snapshots/launchd.out</string>

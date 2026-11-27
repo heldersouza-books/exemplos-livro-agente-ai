@@ -1,0 +1,10 @@
+
+## Alertas
+- Tentativa de login como root (1 ocorrência)
+- Usuário inválido 'admin' (1 ocorrência)
+
+## Avisos
+- sudo executado por 'alice' (1 ocorrência)
+
+## Observações
+- 1 login bem-sucedido (alice).

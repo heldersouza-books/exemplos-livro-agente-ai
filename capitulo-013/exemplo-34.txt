@@ -1,0 +1,1 @@
+Na pasta há dois arquivos: about.txt e app.log. Segundo o about.txt, o Projeto Aurora é uma ferramenta fictícia de inventário de equipamentos, mantida pela equipe Exemplo, versão 0.3.

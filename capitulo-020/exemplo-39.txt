@@ -1,0 +1,1 @@
+ALERT agent-20250101-080013Z.jsonl status=error detail=ConnectionError(...)

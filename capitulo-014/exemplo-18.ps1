@@ -1,0 +1,1 @@
+Get-Content workspace\notes\resumo-aurora.md

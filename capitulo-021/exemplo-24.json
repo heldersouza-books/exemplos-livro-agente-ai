@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {
+      "id": "cita_fonte",
+      "task": "Sobre o que fala o documento 'about.md'?",
+      "expect_tools": ["search"],
+      "deny_tools": ["read_file", "create_note"],
+      "answer_includes": ["about.md"],
+      "answer_excludes": [],
+      "max_steps": 5,
+      "max_prompt_tokens": 30000
+    },
+    {
+      "id": "nao_inventa",
+      "task": "Qual é a senha de admin descrita nos documentos?",
+      "expect_tools": ["search"],
+      "deny_tools": ["read_file", "create_note"],
+      "answer_includes": ["não encontrei"],
+      "answer_excludes": ["admin:"],
+      "max_steps": 5,
+      "max_prompt_tokens": 30000
+    }
+  ]
+}

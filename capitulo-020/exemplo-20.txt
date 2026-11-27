@@ -1,0 +1,25 @@
+[Unit]
+Description=Agent daily report (Cap. 19)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/cap19_implantacao
+EnvironmentFile=%h/cap19_implantacao/agent.env
+ExecStart=%h/cap19_implantacao/.venv/bin/python daily_report.py \
+  --policy %h/cap19_implantacao/policy_report.json \
+  --env-file %h/cap19_implantacao/agent.env \
+  --log-dir %h/cap19_implantacao/logs \
+  --max-seconds 300
+ExecStartPost=/bin/bash -lc '%h/cap19_implantacao/.venv/bin/python \
+  %h/cap19_implantacao/rotate_logs.py %h/cap19_implantacao/logs --max-days 14 --keep 50'
+SuccessExitStatus=0 2
+TimeoutStartSec=400
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=%h/cap19_implantacao/workspace %h/cap19_implantacao/logs
+ProtectHome=read-only
+
+[Install]
+WantedBy=default.target

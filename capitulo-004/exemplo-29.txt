@@ -1,0 +1,2 @@
+Modelos instalados: (nenhum)
+Nenhum modelo instalado. Execute: ollama pull <modelo>

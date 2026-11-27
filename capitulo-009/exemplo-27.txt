@@ -1,0 +1,5 @@
+git status
+git diff --stat
+git diff
+python check_diff.py --allow calc.py
+python -m unittest -v

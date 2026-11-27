@@ -1,0 +1,1 @@
+Test-Path workspace\notes\resumo.txt

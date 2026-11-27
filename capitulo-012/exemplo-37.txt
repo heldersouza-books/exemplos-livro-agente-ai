@@ -1,0 +1,8 @@
+=== Citações em answers/hallucinated_answer.txt ===
+[ OK ] app.log:4: o trecho aparece na linha
+[FAIL] app.log:12: a linha não existe (o arquivo tem 10 linhas)
+[FAIL] app.log:9: o trecho citado não aparece na linha
+[FAIL] logs/server.log:3: arquivo não encontrado no workspace
+[FAIL] about.txt:4: o trecho citado não aparece na linha
+
+Resumo: 1 OK, 0 WARN, 4 FAIL

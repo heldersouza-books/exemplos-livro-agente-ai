@@ -1,0 +1,2 @@
+snapshots/
+workspace/index.sqlite3

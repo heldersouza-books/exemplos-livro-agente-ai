@@ -1,0 +1,14 @@
+=== Sessão 1: Quantas linhas com ERROR existem em app.log? | chamadas: 1 ===
+[ OK ] fim: terminou com resposta em 2 passos
+[ OK ] repetição: nenhuma chamada repetida
+[ OK ] alternância: nenhum padrão A/B/A/B
+[ OK ] erros: no máximo 0 erros seguidos
+
+=== Sessão 2: Qual é a senha do banco de dados? | chamadas: 8 ===
+[FAIL] fim: terminou por max_steps (8 passos)
+[FAIL] repetição: read_file({"path": "config.txt"}) chamada 4 vezes
+[FAIL] repetição: list_files({"path": "."}) chamada 4 vezes
+[FAIL] alternância: chamadas 1 a 4 alternam entre duas ações
+[FAIL] erros: 6 erros seguidos (falha a partir de 3)
+
+Resumo: 4 OK, 0 WARN, 5 FAIL

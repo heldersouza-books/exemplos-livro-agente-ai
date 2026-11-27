@@ -1,0 +1,23 @@
+=== Sistema ===
+[INFO] os: Linux [KERNEL] (x86_64)
+[ OK ] python: Python [VERSÃO]
+[ OK ] venv: ativo ([CAMINHO]/agent-lab/.venv)
+
+=== Ferramentas ===
+[ OK ] git: git version [VERSÃO]
+[INFO] docker: não instalado (opcional até a seção Docker do Capítulo 7)
+
+=== Estrutura do projeto ===
+[ OK ] layout: arquivos obrigatórios presentes
+
+=== Segredos ===
+[ OK ] .gitignore: .env está ignorado
+[ OK ] .env: modo 600
+[ OK ] git: .env não está rastreado
+[ OK ] segredos no código: nenhuma atribuição suspeita em arquivos .py
+
+=== Configuração ===
+[ OK ] settings: provider=ollama model=[MODELO] max_steps=10 api_key=não definida
+[INFO] ollama: não foi possível conectar; confira LLM_BASE_URL e se o Ollama está em execução
+
+Resumo: [N] OK, [N] AVISO, [N] FALHA

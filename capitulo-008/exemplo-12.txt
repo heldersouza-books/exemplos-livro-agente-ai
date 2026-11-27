@@ -1,0 +1,4 @@
+# requirements.txt - runtime dependencies (minimum versions).
+# The base project uses only the standard library, so this file is empty on purpose.
+# From Chapter 12 on, each chapter adds its own lines, for example:
+#   some-package>=1.0

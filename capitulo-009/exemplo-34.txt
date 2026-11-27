@@ -1,0 +1,13 @@
+=== Repository ===
+[ OK ] git repo: baseline commit found
+
+=== Changed files ===
+[ OK ] calc.py: modified, allowed
+[FAIL] test_calc.py: modified, but this file is protected
+[FAIL] notes.txt: new, but outside the allowed files
+
+=== Content ===
+[FAIL] hardcoded secrets: suspicious assignment at calc.py:29
+[ OK ] size: 2 lines changed
+
+Summary: 3 OK, 0 WARN, 3 FAIL

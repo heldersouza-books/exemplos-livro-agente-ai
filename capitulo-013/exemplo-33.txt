@@ -1,0 +1,6 @@
+test_call_model_refuses_key_over_http (test_agent.AgentTests.test_call_model_refuses_key_over_http) ... ok
+[...]
+----------------------------------------------------------------------
+Ran 13 tests in 0.05s
+
+OK

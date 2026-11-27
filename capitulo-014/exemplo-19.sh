@@ -1,0 +1,1 @@
+cat workspace/notes/resumo-aurora.md

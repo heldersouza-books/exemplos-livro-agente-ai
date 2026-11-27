@@ -1,0 +1,11 @@
+{
+  "name": "read_file",
+  "description": "Lê um arquivo de texto dentro da pasta de trabalho. Use para inspecionar logs e configurações. Não use para arquivos binários.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "path": { "type": "string", "description": "Caminho relativo à pasta de trabalho" }
+    },
+    "required": ["path"]
+  }
+}

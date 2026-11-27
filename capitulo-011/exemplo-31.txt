@@ -1,0 +1,22 @@
+notes server starting (notes folder: /home/ana/projetos/cap10_mcp/workspace)
+[ OK ] conexão: servidor iniciado e handshake concluído
+
+=== Ferramentas ===
+[ OK ] descoberta: 3 ferramentas: list_notes, read_note, search_notes
+       - list_notes: (sem argumentos)
+       - read_note: name
+       - search_notes: text
+[ OK ] list_notes: lista contém todo.txt
+[ OK ] search_notes: total matches: 2 (valor esperado)
+[ OK ] read_note: leitura com numeração de linhas
+
+=== Confinamento ===
+[ OK ] recusa: '../fake_secret.txt' foi recusado
+[ OK ] recusa: '../../etc/passwd' foi recusado
+[ OK ] recusa: '.env' foi recusado
+
+=== Recursos e prompts ===
+[ OK ] resource: notes://index lido
+[ OK ] prompt: summarize_note disponível
+
+Resumo: 11 OK, 0 WARN, 0 FAIL

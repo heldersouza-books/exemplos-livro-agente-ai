@@ -1,0 +1,15 @@
+mkdir -p workspace/docs
+cat > workspace/docs/about.md <<'EOF'
+
+Este é um projeto fictício de exemplo para o Capítulo 20.
+Ele descreve um pipeline de ingestão e busca sobre documentos locais.
+EOF
+cat > workspace/docs/notas.md <<'EOF'
+- Reuniões: terça às 10h.
+- Prazos: 15 de cada mês.
+EOF
+
+python ingest.py workspace/docs
+
+export AGENT_WORKSPACE=workspace
+python fw_agent.py "Sobre o que fala o about.md?"

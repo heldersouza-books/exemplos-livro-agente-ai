@@ -1,0 +1,6 @@
+git init
+git check-ignore -v .env .venv .DS_Store
+git add .
+git status
+git commit -m "Initial project skeleton"
+git ls-files

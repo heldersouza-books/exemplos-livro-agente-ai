@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "notes": {
+      "command": "C:\\Users\\ana\\projetos\\cap10_mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\ana\\projetos\\cap10_mcp\\notes_server.py"
+      ]
+    }
+  }
+}

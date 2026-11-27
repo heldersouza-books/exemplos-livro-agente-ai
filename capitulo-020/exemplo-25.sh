@@ -1,0 +1,6 @@
+cp com.exemplo.agent.daily.plist ~/Library/LaunchAgents/
+launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.exemplo.agent.daily.plist
+launchctl print gui/$(id -u)/com.exemplo.agent.daily | head -n 30
+launchctl kickstart -k gui/$(id -u)/com.exemplo.agent.daily
+tail -n 50 logs/launchd.out.log logs/launchd.err.log
+launchctl bootout gui/$(id -u)/com.exemplo.agent.daily

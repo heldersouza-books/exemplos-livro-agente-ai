@@ -1,0 +1,4 @@
+Project: Demo Shop
+Owner: Team Alpha
+Version: 1.4.2
+Support contact: support@example.com

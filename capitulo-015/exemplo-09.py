@@ -1,0 +1,1 @@
+import kb_tools  # noqa: F401  (registers the search_knowledge tool)

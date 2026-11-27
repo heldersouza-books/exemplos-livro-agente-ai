@@ -1,0 +1,7 @@
+--- APROVAÇÃO NECESSÁRIA ---
+Criar arquivo: notes/resumo-aurora.md
+Tamanho: 118 caracteres
+--- conteúdo ---
+O Projeto Aurora é uma ferramenta fictícia de inventário de equipamentos, mantida pela equipe Exemplo, na versão 0.3.
+----------------
+Aprovar? [s/N]

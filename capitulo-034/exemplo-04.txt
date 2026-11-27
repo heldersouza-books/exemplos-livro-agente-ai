@@ -1,0 +1,5 @@
+// opencode.jsonc na raiz do projeto
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "anthropic/claude-sonnet-5-5"
+}

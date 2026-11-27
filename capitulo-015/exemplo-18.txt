@@ -1,0 +1,3 @@
+python make_workspace.py
+python make_docs.py
+python rag.py stats

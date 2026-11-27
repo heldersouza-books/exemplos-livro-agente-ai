@@ -1,0 +1,7 @@
+[ESCRITA] create_note -> notes/resumo.txt (74 caracteres)
+Projeto Horizonte organiza pedidos de suporte.
+Responsável: equipe Atlas.
+Criar esta nota? [s/N] n
+
+Resposta:
+Não criei a nota porque a ação foi negada.

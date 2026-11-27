@@ -1,0 +1,19 @@
+{
+  "model": "nome-do-modelo",
+  "messages": [
+    {"role": "system", "content": "..."},
+    {"role": "user", "content": "O que o about.txt diz?"}
+  ],
+  "tools": [{
+    "type": "function",
+    "function": {
+      "name": "read_file",
+      "description": "Read one text file by relative path.",
+      "parameters": {
+        "type": "object",
+        "properties": {"path": {"type": "string"}},
+        "required": ["path"]
+      }
+    }
+  }]
+}

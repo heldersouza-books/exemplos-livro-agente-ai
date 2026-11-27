@@ -1,0 +1,8 @@
+runs: 1
+tool_calls: 1
+llm_calls: 2
+tokens: prompt=1962 completion=58 total=2020
+llm_time: 1115 ms
+[INFO] 'llama3.2:3b' marcado como local em prices.json: custo de API = 0 (desconsidera luz, CPU e GPU).
+custo (USD): 0.000000
+custo (BRL, cotação 5.40): 0.0000 [sem IOF nem spread]

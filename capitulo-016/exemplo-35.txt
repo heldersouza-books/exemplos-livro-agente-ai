@@ -1,0 +1,2 @@
+Aprovar este plano? [s/N]
+[INFO] Plano não aprovado. Nada foi executado.

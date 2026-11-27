@@ -1,0 +1,10 @@
+{
+  "ferramentas": {
+    "search": "allow",
+    "open_chunk": "allow",
+    "list_files": "deny",
+    "read_file": "deny",
+    "create_note": "deny"
+  },
+  "padrao": "deny"
+}

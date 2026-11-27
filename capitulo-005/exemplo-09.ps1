@@ -1,0 +1,2 @@
+mkdir cap04_ambiente
+cd cap04_ambiente

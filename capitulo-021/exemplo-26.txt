@@ -1,0 +1,2 @@
+<string>--task</string>
+<string>Dê uma visão geral dos documentos em três frases, citando as fontes.</string>

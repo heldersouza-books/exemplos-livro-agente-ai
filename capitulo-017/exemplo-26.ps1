@@ -1,0 +1,1 @@
+Get-Content logs\fw_log.jsonl -Tail 8

@@ -1,0 +1,6 @@
+workspace/
+|---- inbox/          # Arquivos para processar
+|---- arquivado/      # Resultados finais
+|---- reports/        # Relatórios gerados
+|---- logs/           # Logs JSONL
+`---- .env            # Segredos (ignorado pelo Git)

@@ -1,0 +1,19 @@
+agent-lab/
+|---- .env.example        modelo de configuração (vai para o Git)
+|---- .env                configuração real e segredos (NUNCA vai para o Git)
+|---- .gitignore          o que o Git deve ignorar
+|---- .gitattributes      quebras de linha consistentes entre sistemas
+|---- .dockerignore       o que o Docker não pode copiar para a imagem
+|---- Dockerfile          receita da imagem
+|---- README.md
+|---- requirements.txt    dependências com versões mínimas
+|---- agentlab/           código do projeto (pacote Python)
+|   |---- __init__.py
+|   |---- config.py       leitura das configurações
+|   `---- ver.py          exibição de passos do agente (80 colunas, sem ANSI por padrão)
+|---- scripts/
+|   `---- check_env.py    verificação do ambiente (somente leitura)
+|---- tests/
+|   `---- test_config.py
+|---- workspace/          única pasta em que um agent poderá escrever
+`---- logs/               registros de execução

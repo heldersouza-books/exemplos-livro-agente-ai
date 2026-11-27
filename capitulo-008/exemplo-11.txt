@@ -1,0 +1,7 @@
+# .env.example - template, safe to commit. Copy to .env and fill in real values.
+# Do not put quotes around values (Docker's --env-file keeps them literally).
+LLM_PROVIDER=ollama
+LLM_MODEL=llama3.1
+LLM_BASE_URL=http://localhost:11434
+LLM_API_KEY=
+AGENT_MAX_STEPS=10

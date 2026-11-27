@@ -1,0 +1,1 @@
+python3 codigo/cap01/toy_agent.py

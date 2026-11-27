@@ -1,0 +1,1 @@
+python3 codigo/cap14/test_rag.py

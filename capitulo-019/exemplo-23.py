@@ -1,0 +1,1 @@
+    parser.add_argument("--json", action="store_true", help="emitir JSON estável")

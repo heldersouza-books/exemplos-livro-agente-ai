@@ -1,0 +1,2 @@
+python trace.py logs/agent-20250101-120000Z.jsonl
+python costs.py logs/agent-20250101-120000Z.jsonl --model llama3.2:3b

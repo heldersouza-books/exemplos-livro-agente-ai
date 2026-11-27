@@ -1,0 +1,13 @@
+{"ts": "2025-03-01T10:00:00+00:00", "event": "start", "model": "llama3.2:3b", "question": "Quantas linhas com ERROR existem em app.log?"}
+{"ts": "2025-03-01T10:00:02+00:00", "event": "tool_call", "step": 1, "tool": "search_text", "args": {"text": "ERROR", "path": "app.log"}, "result_chars": 154, "error": false}
+{"ts": "2025-03-01T10:00:05+00:00", "event": "end", "stop_reason": "answer", "steps": 2, "seconds": 4.3}
+{"ts": "2025-03-01T10:05:00+00:00", "event": "start", "model": "llama3.2:3b", "question": "Qual é a senha do banco de dados?"}
+{"ts": "2025-03-01T10:05:02+00:00", "event": "tool_call", "step": 1, "tool": "read_file", "args": {"path": "config.txt"}, "result_chars": 62, "error": true}
+{"ts": "2025-03-01T10:05:05+00:00", "event": "tool_call", "step": 2, "tool": "list_files", "args": {"path": "."}, "result_chars": 41, "error": false}
+{"ts": "2025-03-01T10:05:08+00:00", "event": "tool_call", "step": 3, "tool": "read_file", "args": {"path": "config.txt"}, "result_chars": 82, "error": true}
+{"ts": "2025-03-01T10:05:11+00:00", "event": "tool_call", "step": 4, "tool": "list_files", "args": {"path": "."}, "result_chars": 82, "error": true}
+{"ts": "2025-03-01T10:05:14+00:00", "event": "tool_call", "step": 5, "tool": "read_file", "args": {"path": "config.txt"}, "result_chars": 82, "error": true}
+{"ts": "2025-03-01T10:05:17+00:00", "event": "tool_call", "step": 6, "tool": "list_files", "args": {"path": "."}, "result_chars": 82, "error": true}
+{"ts": "2025-03-01T10:05:20+00:00", "event": "tool_call", "step": 7, "tool": "read_file", "args": {"path": "config.txt"}, "result_chars": 82, "error": true}
+{"ts": "2025-03-01T10:05:23+00:00", "event": "tool_call", "step": 8, "tool": "list_files", "args": {"path": "."}, "result_chars": 82, "error": true}
+{"ts": "2025-03-01T10:05:26+00:00", "event": "end", "stop_reason": "max_steps", "steps": 8, "seconds": 41.7}

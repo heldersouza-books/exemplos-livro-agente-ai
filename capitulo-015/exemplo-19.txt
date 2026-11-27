@@ -1,0 +1,3 @@
+python rag.py search "Qual o limite de refeições em viagem?"
+python rag.py search "Quanto tempo dura o encontro com o tutor?"
+python rag.py search "Quantos dias de home office posso ter?"

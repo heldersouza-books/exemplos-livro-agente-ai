@@ -1,0 +1,16 @@
+from google import genai
+from google.genai import types
+import os
+
+client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+
+response = client.models.generate_content(
+    model=os.environ.get("GEMINI_MODEL", "gemini-2.5-flash"),
+    contents="O que é um agent de IA?"
+)
+
+# Obtém dados de uso do modelo
+usage = response.usage_metadata
+print(f"Entrada: {usage.prompt_token_count} tokens")
+print(f"Saída: {usage.candidates_token_count} tokens")
+print(f"Total: {usage.total_token_count} tokens")

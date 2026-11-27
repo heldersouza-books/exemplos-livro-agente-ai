@@ -1,0 +1,6 @@
+Agent analisado: assistente de e-mail (projeto hipotético)
+[FAIL] R1: dados privados (read_inbox) + conteúdo não confiável (read_inbox, fetch_url) + saída externa (fetch_url, send_email): sem aprovação em: fetch_url, send_email
+[WARN] R3: fetch_url envia dados para fora sem aprovação humana
+[WARN] R3: send_email envia dados para fora sem aprovação humana
+[WARN] R4: send_email altera estado sem aprovação humana
+[INFO] Isto cobre só o que foi declarado. Ausência de achados não prova segurança.

@@ -1,0 +1,5 @@
+Modelo               Acertos  Tempo mediano  Passos  Tokens/s
+llama3.2:3b             6/8         5.2 s     2.4      31.0
+qwen2.5:7b              7/8        11.8 s     2.1      14.5
+
+Resultados salvos em results/bench_20250301_101500.json

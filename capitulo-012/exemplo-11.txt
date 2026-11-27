@@ -1,0 +1,16 @@
+
+## Objetivo
+Fazer os testes de `AverageTests` em `test_calc.py` passarem.
+
+## Escopo
+Pode alterar somente `calc.py`. Não toque em `test_calc.py`, `.gitignore` nem `CONTEXTO.md`.
+
+## Restrições
+- Use só a biblioteca padrão do Python.
+- Não instale pacotes e não execute `git commit` nem `git push`.
+
+## Critério de aceitação
+`python -m unittest -v` termina com `OK` e `git diff` mostra somente `calc.py`.
+
+## Entrega
+Liste cada mudança com o motivo, cite arquivo e linha, e diga o que não conseguiu verificar.

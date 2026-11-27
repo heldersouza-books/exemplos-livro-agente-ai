@@ -1,0 +1,30 @@
+
+## 1. O que o agent faz (uma frase)
+
+## 2. O que precisa ser protegido
+
+| Ativo | Onde está | Quem não deveria ter acesso |
+|---|---|---|
+
+## 3. De onde vem conteúdo que não é meu
+
+- [ ] Conteúdo de arquivos
+- [ ] Nomes de arquivos
+- [ ] Descrições e saídas de ferramentas ou servidores MCP
+- [ ] Páginas web, e-mails, chamados
+- [ ] Memória e notas gravadas antes
+- [ ] Saída de outro agent
+
+## 4. O que o agent pode fazer
+
+Preencha capabilities.json e rode capability_audit.py.
+
+## 5. O que pode dar errado
+
+| # | Cenário | Controle | Como eu testo |
+|---|---|---|---|
+
+## 6. Risco residual que eu aceito (e por quê)
+
+## 7. Quem revisa, e quando
+(ao trocar de modelo, de ferramenta ou de dependência)

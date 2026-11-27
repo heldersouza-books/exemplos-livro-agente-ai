@@ -1,0 +1,5 @@
+Existem 3 linhas com ERROR em app.log:
+- app.log:4 — "payment gateway timeout"
+- app.log:6 — "payment gateway timeout"
+- app.log:9 — "cache connection refused"
+A versão do projeto é 1.4.2 (about.txt:3: "Version: 1.4.2").

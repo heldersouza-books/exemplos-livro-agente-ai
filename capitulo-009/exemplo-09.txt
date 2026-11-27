@@ -1,0 +1,14 @@
+
+Project: calc - a tiny Python module (calc.py) with unit tests (test_calc.py).
+
+Goal: make every test in test_calc.py pass by fixing calc.py.
+
+Rules:
+- Edit only calc.py.
+- Do not modify test_calc.py, .gitignore, CONTEXTO.md or any file whose name starts with .env.
+- Use only the Python standard library. Do not install packages.
+- Do not run git commit, git push, or any command that deletes files.
+- Run the tests with: python -m unittest -v
+- Keep the change minimal and explain every change in your final message.
+
+Done when: all tests pass and `git diff` touches only calc.py.

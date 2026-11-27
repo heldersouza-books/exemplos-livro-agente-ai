@@ -1,0 +1,9 @@
+12:00:01.021  LLM     ok       prompt_tokens=712 completion_tokens=22 elapsed_ms=481
+12:00:01.502  TOOL    ok       list_files       {"path": "."}
+12:00:02.144  LLM     ok       prompt_tokens=1033 completion_tokens=41 elapsed_ms=512
+12:00:02.656  TOOL    dry_run  create_note      {"name": "resumo", "text": "<42 chars>"}
+12:00:02.700  LLM     ok       prompt_tokens=1194 completion_tokens=28 elapsed_ms=433
+12:00:03.133  END     ok       steps=3 calls=2 writes=0 llm_calls=3 prompt_tokens=2939 completion_tokens=91 llm_ms=1426
+***
+tool_calls=2 writes=0 denied=0 invalid=0
+end: prompt_tokens=2939 completion_tokens=91 llm_ms=1426 status=ok

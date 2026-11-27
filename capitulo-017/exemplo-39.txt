@@ -1,0 +1,2 @@
+[WARN] Limite atingido: a execução foi interrompida de propósito.
+2

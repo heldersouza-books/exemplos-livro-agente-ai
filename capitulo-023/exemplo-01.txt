@@ -1,0 +1,4 @@
+ollama --version
+ollama list
+ollama pull NOME:TAG
+ollama run NOME:TAG

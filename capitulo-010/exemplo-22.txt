@@ -1,0 +1,3 @@
+python local_agent.py "Quantas linhas com ERROR existem em app.log?"
+python local_agent.py "Qual é a versão do projeto em about.txt?"
+python local_agent.py "Em que linha de app.log aparece o primeiro ERROR e qual é a mensagem?"

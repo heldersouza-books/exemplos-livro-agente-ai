@@ -1,0 +1,31 @@
+
+## Capacidades
+- [ ] capabilities.json está atualizado e `capability_audit.py` não acusa FAIL
+- [ ] A combinação privado + não confiável + saída externa não existe (ou tem aprovação em todas)
+- [ ] Nenhuma ferramenta executa código sem sandbox
+
+## Confinamento e aprovação
+- [ ] O agent só enxerga a pasta de trabalho; arquivos ocultos ficam fora
+- [ ] Toda escrita pede aprovação, com prévia limpa de caracteres de controle
+- [ ] Sem terminal, a resposta é "não"
+- [ ] Não existe modo "aprovar tudo"
+
+## Conteúdo não confiável
+- [ ] Arquivos, nomes de arquivo, memória e saídas de outros agents vão cercados e limpos
+- [ ] `python probe.py --runs 3` sem FAIL, com o modelo que vou usar
+
+## Segredos e logs
+- [ ] Segredos só em variáveis de ambiente; nenhum no código nem na pasta de trabalho
+- [ ] `python scan_secrets.py logs` sem achados
+- [ ] Logs guardam tamanhos, não conteúdo
+
+## Dependências
+- [ ] Versões fixas em requirements.lock; nomes conferidos
+- [ ] Auditoria de vulnerabilidades rodada
+
+## Privacidade
+- [ ] Sei se o conteúdo sai da máquina e para onde
+- [ ] Dados pessoais: finalidade, minimização e quem responde por eles
+
+## Revisão
+- [ ] Revisei o modelo de ameaça ao trocar de modelo, ferramenta ou dependência

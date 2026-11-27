@@ -1,0 +1,1 @@
+python lint_prompt.py tasks/fixed_task.md

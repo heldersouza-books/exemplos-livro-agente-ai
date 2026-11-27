@@ -1,0 +1,10 @@
+2025-03-01 08:00:01 INFO  service started
+2025-03-01 08:00:05 INFO  connected to database
+2025-03-01 08:01:12 WARN  slow query (2300 ms)
+2025-03-01 08:02:40 ERROR payment gateway timeout
+2025-03-01 08:03:02 INFO  retrying payment
+2025-03-01 08:03:09 ERROR payment gateway timeout
+2025-03-01 08:05:44 INFO  payment accepted
+2025-03-01 08:10:00 WARN  disk usage at 85%
+2025-03-01 08:15:31 ERROR cache connection refused
+2025-03-01 08:15:40 INFO  cache reconnected

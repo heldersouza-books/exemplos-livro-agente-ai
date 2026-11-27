@@ -1,0 +1,10 @@
+=== doctor.py — ambiente Windows ===
+
+✔ python     Python 3.12.x
+✔ git        git version 2.x.x
+✔ winget     v1.x.x
+✘ pwsh       não encontrado no PATH
+✘ docker     não encontrado no PATH
+✘ node       não encontrado no PATH
+
+✔ Python interpretador: 3.12.x (64-bit)

@@ -1,0 +1,2 @@
+Objetivo: arrume o código e melhore tudo que puder.
+Escopo: o projeto.

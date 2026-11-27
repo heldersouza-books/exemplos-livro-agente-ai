@@ -1,0 +1,6 @@
+python -m unittest -v
+git init
+git add .
+git commit -m "Baseline: calc with failing tests"
+git switch -c agent/fix-calc
+git status

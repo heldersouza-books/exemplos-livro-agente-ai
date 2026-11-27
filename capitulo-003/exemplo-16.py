@@ -1,0 +1,1 @@
+final = run_agent('Informe o sistema operacional e quantas vezes este agent já foi executado', inject_fault=True)

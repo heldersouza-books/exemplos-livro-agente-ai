@@ -1,0 +1,6 @@
+Há 4 erros no arquivo:
+- app.log:4 — "payment gateway timeout"
+- app.log:12 — "database connection lost"
+- app.log:9 — "disk failure"
+- logs/server.log:3 — "out of memory"
+O contato de suporte está em about.txt:4 — "help@example.com".

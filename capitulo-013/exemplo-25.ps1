@@ -1,0 +1,1 @@
+Remove-Item Env:LLM_BASE_URL, Env:LLM_API_KEY, Env:LLM_MODEL

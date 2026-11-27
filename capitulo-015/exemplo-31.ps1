@@ -1,0 +1,1 @@
+$env:RAG_MODE = "hybrid"

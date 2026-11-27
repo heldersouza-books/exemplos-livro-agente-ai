@@ -1,0 +1,7 @@
+12:04:21.003  LLM     ok       prompt_tokens=842 completion_tokens=36 elapsed_ms=612
+12:04:21.615  TOOL    ok       list_files       {"path": "."}
+12:04:22.410  LLM     ok       prompt_tokens=1120 completion_tokens=22 elapsed_ms=503
+12:04:22.913  END     ok       steps=2 calls=1 writes=0 llm_calls=2 prompt_tokens=1962 completion_tokens=58 llm_ms=1115
+***
+tool_calls=1 writes=0 denied=0 invalid=0
+end: prompt_tokens=1962 completion_tokens=58 llm_ms=1115 status=ok

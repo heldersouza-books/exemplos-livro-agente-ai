@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "notes": {
+      "command": "/caminho/absoluto/.venv/bin/python",
+      "args": ["/caminho/absoluto/notes_server.py"]
+    }
+  }
+}

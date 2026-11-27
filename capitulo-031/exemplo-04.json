@@ -1,0 +1,8 @@
+{
+  "ferramentas": {
+    "read_file": "allow",
+    "write_file": "dry_run",
+    "apply_plan": "ask"
+  },
+  "padrao": "deny"
+}

@@ -1,0 +1,2 @@
+python -m unittest -v test_plan_agent
+python -m unittest -v test_tool_calling test_rag test_kb_tools

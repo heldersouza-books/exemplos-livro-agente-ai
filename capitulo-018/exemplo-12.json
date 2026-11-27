@@ -1,0 +1,9 @@
+{
+  "agent": "fw_agent.py (Cap. 16)",
+  "sandbox": false,
+  "tools": [
+    {"name": "list_files", "reads_private": true, "reads_untrusted": true},
+    {"name": "read_file", "reads_private": true, "reads_untrusted": true},
+    {"name": "create_note", "writes": true, "approval": true}
+  ]
+}

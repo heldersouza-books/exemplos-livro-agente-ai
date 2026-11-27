@@ -1,0 +1,15 @@
+ambiente_livro/
+|---- 00_front_matter.md          # Capa, direitos, agradecimentos
+|---- 01_capitulos/
+|   |---- cap01.md .. cap21.md    # Os 21 capítulos
+|   `---- code/                   # Código dos capítulos
+|---- apendices/
+|   |---- apendice_a_comandos.md
+|   |---- apendice_b_troubleshooting.md
+|   |---- apendice_c_glossario.md
+|   |---- apendice_d_checklist.md
+|   |---- apendice_e_gabaritos.md
+|   |---- apendice_f_referencias.md
+|   `---- cheatsheets_referencia_rapida.md
+|---- cap20_projetos/             # Projetos do Cap. 20
+`---- .gitignore

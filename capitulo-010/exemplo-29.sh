@@ -1,0 +1,1 @@
+lsof -nP -iTCP:11434 -sTCP:LISTEN

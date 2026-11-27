@@ -1,0 +1,7 @@
+    parser.add_argument("--batch", action="store_true",
+                        help="modo não interativo; exige --policy")
+    parser.add_argument("--policy", type=Path, default=None,
+                        help="arquivo JSON com a política (allow/deny/dry_run)")
+    parser.add_argument("--max-seconds", type=int,
+                        default=int(os.environ.get("AGENT_MAX_SECONDS", "0")),
+                        help="limite de tempo total (0 desliga)")

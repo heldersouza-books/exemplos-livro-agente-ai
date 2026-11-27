@@ -1,0 +1,5 @@
+Siga o plano aprovado. Objetivo: fazer todos os testes de test_calc.py
+passarem corrigindo apenas calc.py. Não altere nenhum outro arquivo
+nem os testes. Use somente a biblioteca padrão. Execute os testes com
+"python -m unittest -v". Ao final, liste cada mudança no calc.py com o
+motivo, e diga o que não conseguiu verificar.

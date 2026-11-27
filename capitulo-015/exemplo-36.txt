@@ -1,0 +1,2 @@
+[INFO] Workspace: /home/voce/cap14_memoria_rag/workspace
+[INFO] 4 arquivo(s), 5 trecho(s) indexado(s)

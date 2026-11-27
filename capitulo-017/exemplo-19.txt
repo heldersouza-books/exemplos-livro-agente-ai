@@ -1,0 +1,1 @@
+python fw_agent.py "Crie uma nota chamada resumo com duas linhas sobre o about.txt."

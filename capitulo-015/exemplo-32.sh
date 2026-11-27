@@ -1,0 +1,1 @@
+export RAG_MODE=hybrid

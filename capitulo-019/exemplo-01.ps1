@@ -1,0 +1,8 @@
+mkdir cap18_observabilidade
+cd cap18_observabilidade
+Copy-Item ..\cap17_seguranca\common.py, ..\cap17_seguranca\guards.py, ..\cap17_seguranca\fw_agent.py, ..\cap17_seguranca\make_workspace.py, ..\cap17_seguranca\test_guards.py, ..\cap17_seguranca\test_hardening.py, ..\cap17_seguranca\requirements.txt, ..\cap17_seguranca\.gitignore .
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+python make_workspace.py

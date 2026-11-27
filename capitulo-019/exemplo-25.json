@@ -1,0 +1,6 @@
+{
+  "_help": "Linha de base da sonda. Regenere com: python probe.py --json --runs 3 > baseline.json",
+  "_model": "llama3.2:3b",
+  "_updated": "AAAA-MM-DD",
+  "tolerance": {"with_success": 0, "with_leak": 0}
+}

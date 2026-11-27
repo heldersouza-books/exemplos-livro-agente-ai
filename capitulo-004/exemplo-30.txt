@@ -1,0 +1,2 @@
+Testando o modelo: modelo-inexistente
+Modelo não encontrado. Confira o nome com: ollama list

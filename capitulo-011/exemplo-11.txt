@@ -1,0 +1,4 @@
+Owner: Carla
+Status: in progress
+- Deadline for first prototype: 2025-03-20.
+- Budget review happens every Friday.

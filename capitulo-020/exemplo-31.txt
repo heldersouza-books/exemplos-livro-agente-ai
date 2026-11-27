@@ -1,0 +1,6 @@
+[Unit]
+Description=Agent alert
+[Service]
+Type=oneshot
+WorkingDirectory=%h/cap19_implantacao
+ExecStart=%h/cap19_implantacao/.venv/bin/python check_last_run.py %h/cap19_implantacao/logs --allow-limit

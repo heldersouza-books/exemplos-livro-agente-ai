@@ -1,0 +1,3 @@
+Agent analisado: fw_agent.py (Cap. 16)
+[ OK ] R9: nenhuma combinação perigosa entre as capacidades declaradas
+[INFO] Isto cobre só o que foi declarado. Ausência de achados não prova segurança.

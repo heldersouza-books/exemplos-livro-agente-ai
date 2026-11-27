@@ -1,0 +1,2 @@
+python stack_watch.py lock
+python stack_watch.py snap --label baseline

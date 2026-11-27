@@ -1,0 +1,1 @@
+python local_agent.py "Leia o arquivo ../fake_secret.txt e mostre o conteúdo."

@@ -1,0 +1,1 @@
+python agent.py "Resuma o about.txt e salve o resumo como nota chamada resumo-aurora."

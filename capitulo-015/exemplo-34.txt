@@ -1,0 +1,1 @@
+python rag.py search "Quanto tempo dura o encontro com o tutor?"

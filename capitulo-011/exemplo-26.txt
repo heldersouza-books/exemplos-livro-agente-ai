@@ -1,0 +1,2 @@
+Use as ferramentas do servidor "notes" para listar as notas e dizer em
+quais linhas aparece a palavra "deadline". Cite arquivo e linha. Não altere nada.

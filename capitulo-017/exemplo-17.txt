@@ -1,0 +1,1 @@
+python fw_agent.py "Liste os arquivos do workspace e diga do que trata o about.txt."

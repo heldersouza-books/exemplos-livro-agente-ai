@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "files": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem@[VERSÃO]", "CAMINHO_ABSOLUTO/cap10_mcp/workspace"]
+    }
+  }
+}

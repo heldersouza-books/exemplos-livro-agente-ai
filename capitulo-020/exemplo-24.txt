@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.exemplo.agent.daily</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/SEU_USUARIO/cap19_implantacao/.venv/bin/python</string>
+    <string>/Users/SEU_USUARIO/cap19_implantacao/daily_report.py</string>
+    <string>--policy</string>
+    <string>/Users/SEU_USUARIO/cap19_implantacao/policy_report.json</string>
+    <string>--env-file</string>
+    <string>/Users/SEU_USUARIO/cap19_implantacao/agent.env</string>
+    <string>--log-dir</string>
+    <string>/Users/SEU_USUARIO/cap19_implantacao/logs</string>
+    <string>--max-seconds</string>
+    <string>300</string>
+  </array>
+
+  <key>WorkingDirectory</key>
+  <string>/Users/SEU_USUARIO/cap19_implantacao</string>
+
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key><integer>8</integer>
+    <key>Minute</key><integer>0</integer>
+  </dict>
+
+  <key>RunAtLoad</key><false/>
+  <key>StandardOutPath</key>
+  <string>/Users/SEU_USUARIO/cap19_implantacao/logs/launchd.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/SEU_USUARIO/cap19_implantacao/logs/launchd.err.log</string>
+</dict>
+</plist>

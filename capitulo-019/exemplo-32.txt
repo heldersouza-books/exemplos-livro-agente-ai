@@ -1,0 +1,2 @@
+python trace.py logs/agent.jsonl
+python costs.py logs/agent.jsonl --model llama3.2:3b --usd-brl 5.40

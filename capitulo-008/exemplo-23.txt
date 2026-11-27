@@ -1,0 +1,4 @@
+python -m unittest -v
+python -m agentlab.config
+python -m agentlab.ver
+python scripts/check_env.py

@@ -1,0 +1,5 @@
+{"steps": [
+  {"tool": "search_knowledge",
+   "args": {"query": "prazo reembolso", "top_k": 3},
+   "why": "find the refund deadline"}
+]}

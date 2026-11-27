@@ -1,0 +1,1 @@
+python analyze_log.py sample_logs/looping_agent.jsonl

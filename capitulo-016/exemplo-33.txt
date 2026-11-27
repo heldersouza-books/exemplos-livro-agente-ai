@@ -1,0 +1,8 @@
+Plano proposto pelo modelo:
+  1. [leitura] search_knowledge {"query": "limite refeições viagem", "top_k": 3}
+     motivo: find the meal limit in the reimbursement policy
+Aprovar este plano? [s/N] s
+[ OK ] passo 1: search_knowledge (ok)
+
+Resposta:
+O limite de refeições em viagem é de R$ 80,00 por dia [docs/politica_reembolso.md#1].

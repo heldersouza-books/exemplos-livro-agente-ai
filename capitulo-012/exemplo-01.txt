@@ -1,0 +1,12 @@
+
+Estado: passo 2 de 4 concluído (último commit: <hash>)
+
+| # | Passo | Arquivos | Critério de aceitação | Estado |
+|---|-------|----------|-----------------------|--------|
+| 1 | Corrigir `average` | calc.py | `python -m unittest -v` (AverageTests) em OK | feito |
+| 2 | Corrigir `percentage` | calc.py | idem (PercentageTests) | feito |
+| 3 | Corrigir `clamp` | calc.py | idem (ClampTests) | pendente |
+| 4 | Revisão final | - | `check_diff.py --allow calc.py` sem FAIL | pendente |
+
+Decisões tomadas: <o que foi decidido e por quê>
+Já tentado e descartado: <abordagens que não funcionaram>

@@ -1,0 +1,1 @@
+Get-Content logs\agent_log.jsonl

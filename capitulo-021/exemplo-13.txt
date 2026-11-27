@@ -1,0 +1,13 @@
+@echo off
+setlocal
+cd /d "%~dp0"
+call .venv\Scripts\activate.bat
+python daily_report.py ^
+  --policy policy_fileorg.json ^
+  --env-file agent.env ^
+  --log-dir logs ^
+  --task "Organize a inbox e me mostre o resultado em uma frase." ^
+  --max-seconds 180
+set EXITCODE=%ERRORLEVEL%
+python rotate_logs.py logs --max-days 14 --keep 50
+exit /b %EXITCODE%

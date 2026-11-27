@@ -1,0 +1,9 @@
+{
+  "destinos": ["Documentos", "Imagens", "Arquivos", "Revisar"],
+  "sugestoes_por_extensao": {
+    ".pdf": "Documentos", ".docx": "Documentos", ".odt": "Documentos",
+    ".txt": "Documentos", ".md": "Documentos",
+    ".jpg": "Imagens", ".jpeg": "Imagens", ".png": "Imagens", ".gif": "Imagens",
+    ".zip": "Arquivos", ".7z": "Arquivos", ".tar": "Arquivos", ".gz": "Arquivos"
+  }
+}

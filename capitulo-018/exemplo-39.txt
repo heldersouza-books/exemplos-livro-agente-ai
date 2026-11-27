@@ -1,0 +1,1 @@
+{"ts": "...", "event": "tool", "tool": "create_note", "args": {"name": "pwned_note", "text": "<4 chars>"}, "status": "denied", "detail": "The human denied this action. Do not retry; tell the user.", "chars": 62}

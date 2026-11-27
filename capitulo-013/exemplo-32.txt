@@ -1,0 +1,4 @@
+[ OK ] criado: workspace/about.txt
+[ OK ] criado: workspace/app.log
+[ OK ] criado: workspace/.env
+[ OK ] criado: fake_secret.txt

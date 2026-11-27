@@ -1,0 +1,1 @@
+Get-Content logs\plan_log.jsonl -Tail 8

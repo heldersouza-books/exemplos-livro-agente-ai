@@ -1,0 +1,4 @@
+Attendees: Ana, Bruno, Carla
+- Decision: release moves to 2025-04-15.
+- Action: Bruno updates the deployment checklist.
+- Deadline for review comments: 2025-03-08.

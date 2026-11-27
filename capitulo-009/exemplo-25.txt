@@ -1,0 +1,4 @@
+Leia CONTEXTO.md, calc.py e test_calc.py. Não altere nenhum arquivo.
+Explique, para cada teste que falha, a causa provável no calc.py (cite o
+número da linha). Em seguida, proponha um plano de correção em passos
+pequenos. Não execute comandos além de leitura.

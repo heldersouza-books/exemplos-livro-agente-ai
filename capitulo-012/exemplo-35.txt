@@ -1,0 +1,1 @@
+[WARN] total: ~247 tokens de 600 (41%; aviso acima de 15%)

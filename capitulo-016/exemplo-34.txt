@@ -1,0 +1,4 @@
+Plano proposto pelo modelo:
+  1. [leitura] search_knowledge {"query": "prazo reembolso", "top_k": 3}
+  2. [ESCRITA] create_note {"name": "prazo-reembolso", "text": "Source: ...\n..."}
+Aprovar este plano? [s] aprovar tudo, [l] só leituras, [N] não

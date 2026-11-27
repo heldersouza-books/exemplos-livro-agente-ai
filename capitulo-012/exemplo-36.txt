@@ -1,0 +1,7 @@
+=== Citações em answers/good_answer.txt ===
+[ OK ] app.log:4: o trecho aparece na linha
+[ OK ] app.log:6: o trecho aparece na linha
+[ OK ] app.log:9: o trecho aparece na linha
+[ OK ] about.txt:3: o trecho aparece na linha
+
+Resumo: 4 OK, 0 WARN, 0 FAIL

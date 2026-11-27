@@ -1,0 +1,16 @@
+from openai import OpenAI
+import os
+
+client = OpenAI(api_key=os.environ["LLM_API_KEY"])
+
+response = client.chat.completions.create(
+    model=os.environ.get("LLM_MODEL", "gpt-4o-mini"),
+    messages=[
+        {"role": "system", "content": "Você é um assistente de resumo."},
+        {"role": "user", "content": "Resuma os erros mais frequentes deste log: [inserir log aqui]"},
+    ],
+    max_tokens=300,
+    temperature=0.3
+)
+
+print(response.choices[0].message.content)

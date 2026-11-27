@@ -1,0 +1,1 @@
+opencode debug paths config

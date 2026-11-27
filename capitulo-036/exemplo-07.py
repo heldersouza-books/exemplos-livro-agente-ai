@@ -1,0 +1,13 @@
+from google import genai
+from google.genai import types
+import os
+
+client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+
+response = client.models.generate_content(
+    model=os.environ.get("GEMINI_MODEL", "gemini-2.5-flash"),
+    contents="Explique em uma frase o que é um agent de IA.",
+    config=types.GenerateContentConfig(temperature=0.7, max_output_tokens=150)
+)
+
+print(response.text)

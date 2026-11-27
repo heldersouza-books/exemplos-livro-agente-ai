@@ -1,0 +1,2 @@
+python stack_watch.py snap --label depois
+python stack_watch.py diff

@@ -1,0 +1,9 @@
+{
+  "agent": "assistente de e-mail (projeto hipotético)",
+  "sandbox": false,
+  "tools": [
+    {"name": "read_inbox", "reads_private": true, "reads_untrusted": true},
+    {"name": "fetch_url", "reads_untrusted": true, "sends_out": true},
+    {"name": "send_email", "sends_out": true, "writes": true}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "role": "assistant",
+  "content": "",
+  "tool_calls": [{
+    "id": "call_1",
+    "type": "function",
+    "function": {"name": "read_file", "arguments": "{\"path\": \"about.txt\"}"}
+  }]
+}

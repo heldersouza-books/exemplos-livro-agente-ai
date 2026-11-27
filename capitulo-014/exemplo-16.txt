@@ -1,0 +1,1 @@
+python agent.py "Quantas linhas do app.log mencionam error? Cite arquivo e linha."

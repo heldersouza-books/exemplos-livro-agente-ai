@@ -1,0 +1,1 @@
+tail -n 8 logs/plan_log.jsonl

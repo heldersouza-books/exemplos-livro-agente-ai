@@ -1,0 +1,1 @@
+Get-ChildItem common.py, guards.py, fw_agent.py | ForEach-Object { "{0,5} {1}" -f (Get-Content $_).Count, $_.Name }

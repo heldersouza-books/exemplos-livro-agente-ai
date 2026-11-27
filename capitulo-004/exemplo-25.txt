@@ -1,0 +1,10 @@
+Modelos instalados: llama3.1:latest
+Testando o modelo: llama3.1:latest
+
+Resposta: Um agent de IA usa um modelo para escolher ações em busca de um objetivo.
+
+Tempo total:             9,84 s
+Tempo de carga do modelo: 6,12 s (maior na primeira chamada)
+Tokens de entrada:       18
+Tokens de saída:         26
+Velocidade de geração:   11,3 tokens/s

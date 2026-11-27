@@ -1,0 +1,9 @@
+mkdir -p workspace/logs_in
+cat > workspace/logs_in/auth.log <<'EOF'
+Jan 10 08:00:00 host sshd[1001]: Accepted password for alice from 10.0.0.1
+Jan 10 08:00:12 host sshd[1002]: Failed password for root from 10.0.0.2
+Jan 10 08:00:30 host sudo: alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/bin/ls
+Jan 10 08:01:00 host sshd[1005]: Invalid user admin from 10.0.0.3
+EOF
+export AGENT_WORKSPACE=workspace
+python fw_agent.py "Faça a triagem dos logs e grave o resumo."

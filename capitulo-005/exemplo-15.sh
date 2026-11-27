@@ -1,0 +1,7 @@
+sudo apt update && sudo apt install -y python3 python3-venv git
+mkdir -p ~/projetos/cap01_toy_agent && cd ~/projetos/cap01_toy_agent
+# copie o arquivo do Windows (troque SEU_USUARIO pelo seu nome de usuário do Windows)
+cp /mnt/c/Users/SEU_USUARIO/cap01_toy_agent/toy_agent.py .
+python3 -m venv .venv
+source .venv/bin/activate
+python3 toy_agent.py

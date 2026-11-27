@@ -1,0 +1,1 @@
+cat logs/agent_log.jsonl

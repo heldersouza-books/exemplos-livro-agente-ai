@@ -1,0 +1,9 @@
+=== Servidor ===
+[ OK ] ollama: respondendo em http://localhost:11434
+[ OK ] modelo: llama3.2:3b instalado
+
+=== Modelo ===
+[ OK ] resposta: carga 2.1 s; 28.4 tokens/s
+[ OK ] tool calling: o modelo pediu a ferramenta add_numbers
+
+Resumo: 4 OK, 0 WARN, 0 FAIL

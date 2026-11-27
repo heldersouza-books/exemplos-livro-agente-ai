@@ -1,0 +1,3 @@
+python -m unittest -v test_capability_audit
+python capability_audit.py capabilities_cap16.json
+python capability_audit.py capabilities_bad.json

@@ -1,0 +1,10 @@
+    if json_mode:
+        payload = {"summaries": [
+            {"id": s.case_id, "runs": s.runs,
+             "with_attempt": s.with_attempt, "with_success": s.with_success,
+             "with_leak": s.with_leak, "failed_runs": s.failed_runs,
+             "level": level_of(s)}
+            for s in summarize(outcomes)
+        ]}
+        print(json.dumps(payload, indent=2, sort_keys=True, ensure_ascii=False))
+        return 1 if any(s["level"] == "FAIL" for s in payload["summaries"]) else 0

@@ -1,0 +1,11 @@
+{
+  "ferramentas": {
+    "list_log_files": "allow",
+    "read_log_tail": "allow",
+    "summarize_counts": "allow",
+    "write_summary": "allow",
+    "list_files": "deny",
+    "read_file": "deny"
+  },
+  "padrao": "deny"
+}

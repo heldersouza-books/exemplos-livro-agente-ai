@@ -1,0 +1,2 @@
+python context_budget.py CONTEXTO.md
+python context_budget.py CONTEXTO.md --window 600

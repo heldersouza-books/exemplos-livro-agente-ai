@@ -1,0 +1,10 @@
+{
+  "ferramentas": {
+    "list_inbox": "allow",
+    "list_files": "allow",
+    "read_file": "deny",
+    "create_note": "deny",
+    "apply_plan": "ask"
+  },
+  "padrao": "deny"
+}

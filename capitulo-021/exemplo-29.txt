@@ -1,0 +1,6 @@
+[WRITE] Aplicar plano?
+  mover  boleto.pdf   ->  arquivado/Documentos/
+  mover  foto.jpg     ->  arquivado/Imagens/
+  mover  coisa.xyz    ->  arquivado/Revisar/
+Aprovar? [s/N] y
+{"movidos":[{"nome":"boleto.pdf","destino":"Documentos"},...],"ignorados":[]}
