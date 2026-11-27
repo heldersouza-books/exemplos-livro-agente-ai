@@ -1,3 +1,10 @@
+# Agentes de IA na Prática
+# Crie agentes autônomos em Python, do primeiro laço à produção
+# Hélder Souza
+# 2026
+# © 2026 Hélder Souza. Todos os direitos reservados.
+# Contato: helder.souza@mailfence.com
+
 # GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-010/capitulo-010-exemplo-09.py
 #!/usr/bin/env python3
 """check_local.py - preflight check for the local agent of Chapter 9.

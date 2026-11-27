@@ -1,2 +1,9 @@
+# Agentes de IA na Prática
+# Crie agentes autônomos em Python, do primeiro laço à produção
+# Hélder Souza
+# 2026
+# © 2026 Hélder Souza. Todos os direitos reservados.
+# Contato: helder.souza@mailfence.com
+
 # GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-019/capitulo-019-exemplo-27.txt
 python -m unittest -v test_guards test_hardening test_budget test_trace test_costs test_eval

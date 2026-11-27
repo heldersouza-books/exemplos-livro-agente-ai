@@ -1,3 +1,10 @@
+# Agentes de IA na Prática
+# Crie agentes autônomos em Python, do primeiro laço à produção
+# Hélder Souza
+# 2026
+# © 2026 Hélder Souza. Todos os direitos reservados.
+# Contato: helder.souza@mailfence.com
+
 # GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-009/capitulo-009-exemplo-25.txt
 Leia CONTEXTO.md, calc.py e test_calc.py. Não altere nenhum arquivo.
 Explique, para cada teste que falha, a causa provável no calc.py (cite o

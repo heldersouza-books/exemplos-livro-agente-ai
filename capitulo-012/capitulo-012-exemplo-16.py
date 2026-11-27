@@ -1,3 +1,10 @@
+# Agentes de IA na Prática
+# Crie agentes autônomos em Python, do primeiro laço à produção
+# Hélder Souza
+# 2026
+# © 2026 Hélder Souza. Todos os direitos reservados.
+# Contato: helder.souza@mailfence.com
+
 # GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-012/capitulo-012-exemplo-16.py
 #!/usr/bin/env python3
 """context_budget.py - estimate how much of the context window your instruction files use (Chapter 11).

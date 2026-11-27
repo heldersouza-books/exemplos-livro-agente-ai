@@ -1,4 +1,10 @@
 {
+  "_book": "Agentes de IA na Prática",
+  "_subtitle": "Crie agentes autônomos em Python, do primeiro laço à produção",
+  "_author": "Hélder Souza",
+  "_year": "2026",
+  "_copyright": "© 2026 Hélder Souza. Todos os direitos reservados.",
+  "_contact": "helder.souza@mailfence.com",
   "$schema": "https://opencode.ai/config.json",
   "instructions": [
     "CONTRIBUTING.md",

@@ -1,3 +1,10 @@
+# Agentes de IA na Prática
+# Crie agentes autônomos em Python, do primeiro laço à produção
+# Hélder Souza
+# 2026
+# © 2026 Hélder Souza. Todos os direitos reservados.
+# Contato: helder.souza@mailfence.com
+
 # GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-011/capitulo-011-exemplo-31.txt
 notes server starting (notes folder: /home/ana/projetos/cap10_mcp/workspace)
 [ OK ] conexão: servidor iniciado e handshake concluído

@@ -1,3 +1,10 @@
+# Agentes de IA na Prática
+# Crie agentes autônomos em Python, do primeiro laço à produção
+# Hélder Souza
+# 2026
+# © 2026 Hélder Souza. Todos os direitos reservados.
+# Contato: helder.souza@mailfence.com
+
 # GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-022/capitulo-022-exemplo-28.txt
 Comparando snap-20250110-083012Z.json -> snap-20250117-080003Z.json
 [ferramenta] ~ ollama 0.5.1 -> 0.6.0 (MAJOR, upgrade)

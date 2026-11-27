@@ -1,3 +1,10 @@
+# Agentes de IA na Prática
+# Crie agentes autônomos em Python, do primeiro laço à produção
+# Hélder Souza
+# 2026
+# © 2026 Hélder Souza. Todos os direitos reservados.
+# Contato: helder.souza@mailfence.com
+
 # GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-012/capitulo-012-exemplo-14.txt
 {"ts": "2025-03-01T10:00:00+00:00", "event": "start", "model": "llama3.2:3b", "question": "Quantas linhas com ERROR existem em app.log?"}
 {"ts": "2025-03-01T10:00:02+00:00", "event": "tool_call", "step": 1, "tool": "search_text", "args": {"text": "ERROR", "path": "app.log"}, "result_chars": 154, "error": false}
