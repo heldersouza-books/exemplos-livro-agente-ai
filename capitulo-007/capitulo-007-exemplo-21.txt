@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-007/capitulo-007-exemplo-21.txt
 === Sistema operacional ===
 macOS [VERSÃO] (compilação [BUILD])
 Arquitetura: arm64

@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-035/capitulo-035-exemplo-08.py
 from openai import OpenAI, RateLimitError, APIError
 import time
 import os

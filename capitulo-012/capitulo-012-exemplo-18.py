@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-012/capitulo-012-exemplo-18.py
 #!/usr/bin/env python3
 """analyze_log.py - look for loops and runaway behavior in an agent's JSONL log (Chapter 11).
 

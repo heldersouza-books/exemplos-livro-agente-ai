@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-021/capitulo-021-exemplo-22.py
 """Tools for Project C: read-only search over a pre-built index.
 
 'search(q, k)' returns top-k chunks with file and offset. 'open_chunk(arquivo,

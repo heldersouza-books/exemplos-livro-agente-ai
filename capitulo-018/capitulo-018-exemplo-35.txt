@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-018/capitulo-018-exemplo-35.txt
 Agent analisado: fw_agent.py (Cap. 16)
 [ OK ] R9: nenhuma combinação perigosa entre as capacidades declaradas
 [INFO] Isto cobre só o que foi declarado. Ausência de achados não prova segurança.

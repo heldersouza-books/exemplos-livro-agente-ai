@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-018/capitulo-018-exemplo-08.py
 """Tests for the Chapter 17 hardening of guards.py.
 
     python -m unittest -v test_hardening

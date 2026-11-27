@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-022/capitulo-022-exemplo-06.py
 def _db(workspace: Path) -> sqlite3.Connection:
     # as_uri() percent-encodes spaces, '#', '?' and handles Windows drive letters.
     path = (workspace / "index.sqlite3").resolve()

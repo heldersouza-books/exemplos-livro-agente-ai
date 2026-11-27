@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-031/capitulo-031-exemplo-03.sh
 # Servidor responde?
 curl http://localhost:11434/api/tags
 

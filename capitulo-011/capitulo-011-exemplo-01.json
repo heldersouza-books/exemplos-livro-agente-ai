@@ -8,10 +8,17 @@
         "description": "Case-insensitive literal search in all notes.",
         "inputSchema": {
           "type": "object",
-          "properties": {"text": {"type": "string"}},
-          "required": ["text"]
+          "properties": {
+            "text": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "text"
+          ]
         }
       }
     ]
-  }
+  },
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-011/capitulo-011-exemplo-01.json"
 }

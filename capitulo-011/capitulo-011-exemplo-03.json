@@ -1,3 +1,14 @@
-{"jsonrpc": "2.0", "id": 3,
- "result": {"content": [{"type": "text", "text": "total matches: 2\n..."}],
-            "isError": false}}
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "total matches: 2\n..."
+      }
+    ],
+    "isError": false
+  },
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-011/capitulo-011-exemplo-03.json"
+}

@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-005/capitulo-005-exemplo-10.ps1
 # env_check.ps1 - read-only diagnostics for the Windows agent-dev environment
 
 function Test-Tool {

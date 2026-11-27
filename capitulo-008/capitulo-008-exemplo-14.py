@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-008/capitulo-008-exemplo-14.py
 """test_config.py - unit tests for agentlab.config (standard library only).
 
 Run from the project root:  python -m unittest -v

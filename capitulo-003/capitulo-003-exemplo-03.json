@@ -4,8 +4,14 @@
   "parameters": {
     "type": "object",
     "properties": {
-      "path": { "type": "string", "description": "Caminho relativo à pasta de trabalho" }
+      "path": {
+        "type": "string",
+        "description": "Caminho relativo à pasta de trabalho"
+      }
     },
-    "required": ["path"]
-  }
+    "required": [
+      "path"
+    ]
+  },
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-003/capitulo-003-exemplo-03.json"
 }

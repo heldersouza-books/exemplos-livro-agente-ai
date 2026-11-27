@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-015/capitulo-015-exemplo-08.py
 """Adds the read-only `search_knowledge` tool to the Chapter 13 registry.
 
 Import this module once (agent.py does) and the tool becomes available.

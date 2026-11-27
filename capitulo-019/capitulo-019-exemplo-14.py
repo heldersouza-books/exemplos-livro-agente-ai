@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-019/capitulo-019-exemplo-14.py
 """Pretty-print the JSONL log of an agent run (Chapter 18).
 
 Standard library only. The log file is the one written by guards.py.

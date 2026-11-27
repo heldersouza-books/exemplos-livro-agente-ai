@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-008/capitulo-008-exemplo-40.txt
 .gitignore:2:.env   .env
 .gitignore:7:.venv/ .venv
 .gitignore:18:.DS_Store .DS_Store

@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-002/capitulo-002-exemplo-12.txt
 [etapa 1] decisão do modelo: chamar ferramenta get_os
 [etapa 1] resultado da ferramenta: Linux 7.2.11-200.fc44.x86_64
 [etapa 2] decisão do modelo: chamar ferramenta list_files

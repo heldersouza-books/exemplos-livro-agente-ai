@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-012/capitulo-012-exemplo-07.txt
 2025-03-01 08:00:01 INFO  service started
 2025-03-01 08:00:05 INFO  connected to database
 2025-03-01 08:01:12 WARN  slow query (2300 ms)

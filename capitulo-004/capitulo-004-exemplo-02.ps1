@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-004/capitulo-004-exemplo-02.ps1
 # RAM total em bytes (divida por 1073741824 para obter GB)
 Get-CimInstance Win32_ComputerSystem | Select-Object TotalPhysicalMemory
 # Placa de vídeo NVIDIA, se existir

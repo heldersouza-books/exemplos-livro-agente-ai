@@ -4,5 +4,6 @@
     "read_file": "allow",
     "list_files": "allow",
     "search_text": "allow"
-  }
+  },
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-030/capitulo-030-exemplo-02.json"
 }

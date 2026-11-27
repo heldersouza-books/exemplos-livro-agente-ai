@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-022/capitulo-022-exemplo-05.py
 def _well_formed(entry) -> bool:
     """A decision must be a dict with string 'nome' and string 'destino'."""
     return (isinstance(entry, dict)

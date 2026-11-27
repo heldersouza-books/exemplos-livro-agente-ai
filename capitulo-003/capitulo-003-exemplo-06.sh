@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-003/capitulo-003-exemplo-06.sh
 mkdir cap02_anatomia && cd cap02_anatomia
 python3 -m venv .venv
 source .venv/bin/activate

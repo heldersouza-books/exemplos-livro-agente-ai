@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-009/capitulo-009-exemplo-07.py
 """calc.py - small module used as the practice target in Chapter 8.
 
 Python 3.11+, standard library only.

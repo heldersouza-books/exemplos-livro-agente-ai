@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-012/capitulo-012-exemplo-15.py
 #!/usr/bin/env python3
 """lint_prompt.py - check task prompt files for the five parts of a good request (Chapter 11).
 

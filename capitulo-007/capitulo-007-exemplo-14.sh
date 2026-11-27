@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-007/capitulo-007-exemplo-14.sh
 #!/usr/bin/env zsh
 # env_check.zsh - read-only diagnostics for the macOS agent-dev environment.
 # It only reads and reports; it changes nothing on the system.

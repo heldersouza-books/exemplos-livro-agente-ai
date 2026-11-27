@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-021/capitulo-021-exemplo-14.py
 """Tools for Project B: read a few recent log files and summarize events.
 
 Read-only. 'list_log_files' and 'read_log_tail' expose files inside the

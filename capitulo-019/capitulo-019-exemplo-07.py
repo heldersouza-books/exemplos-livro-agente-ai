@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-019/capitulo-019-exemplo-07.py
     def record_llm(self, prompt_tokens: int | None, completion_tokens: int | None,
                    elapsed_ms: int) -> None:
         """Record one LLM call. None means the provider did not report usage."""

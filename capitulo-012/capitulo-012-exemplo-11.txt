@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-012/capitulo-012-exemplo-11.txt
 
 ## Objetivo
 Fazer os testes de `AverageTests` em `test_calc.py` passarem.

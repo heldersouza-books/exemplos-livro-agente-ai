@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-012/capitulo-012-exemplo-17.py
 #!/usr/bin/env python3
 """check_citations.py - verify "file:line" citations in an agent's answer against the real files (Chapter 11).
 

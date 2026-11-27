@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-012/capitulo-012-exemplo-12.txt
 Existem 3 linhas com ERROR em app.log:
 - app.log:4 — "payment gateway timeout"
 - app.log:6 — "payment gateway timeout"

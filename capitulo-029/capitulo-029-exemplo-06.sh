@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-029/capitulo-029-exemplo-06.sh
 # 1. Verificar versões
 python3 --version
 git --version

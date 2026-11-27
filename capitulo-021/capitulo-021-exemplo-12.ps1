@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-021/capitulo-021-exemplo-12.ps1
 mkdir workspace\inbox
 echo "pdf falso"  | Out-File -Encoding UTF8 workspace\inbox\boleto.pdf
 echo "imagem"     | Out-File -Encoding UTF8 workspace\inbox\foto.jpg

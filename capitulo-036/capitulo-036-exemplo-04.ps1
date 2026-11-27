@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-036/capitulo-036-exemplo-04.ps1
 $body = @{
     contents = @(
         @{"role" = "user"; "parts" = @(@{"text" = "Explique em uma frase o que é um agent de IA."})}

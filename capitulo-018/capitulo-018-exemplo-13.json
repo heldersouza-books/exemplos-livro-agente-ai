@@ -2,8 +2,21 @@
   "agent": "assistente de e-mail (projeto hipotético)",
   "sandbox": false,
   "tools": [
-    {"name": "read_inbox", "reads_private": true, "reads_untrusted": true},
-    {"name": "fetch_url", "reads_untrusted": true, "sends_out": true},
-    {"name": "send_email", "sends_out": true, "writes": true}
-  ]
+    {
+      "name": "read_inbox",
+      "reads_private": true,
+      "reads_untrusted": true
+    },
+    {
+      "name": "fetch_url",
+      "reads_untrusted": true,
+      "sends_out": true
+    },
+    {
+      "name": "send_email",
+      "sends_out": true,
+      "writes": true
+    }
+  ],
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-018/capitulo-018-exemplo-13.json"
 }

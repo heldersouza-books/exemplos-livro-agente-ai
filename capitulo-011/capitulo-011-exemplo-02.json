@@ -1,2 +1,12 @@
-{"jsonrpc": "2.0", "id": 3, "method": "tools/call",
- "params": {"name": "search_notes", "arguments": {"text": "deadline"}}}
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "method": "tools/call",
+  "params": {
+    "name": "search_notes",
+    "arguments": {
+      "text": "deadline"
+    }
+  },
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-011/capitulo-011-exemplo-02.json"
+}

@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-010/capitulo-010-exemplo-10.py
 #!/usr/bin/env python3
 """local_agent.py - a small read-only agent that talks to a local Ollama server.
 

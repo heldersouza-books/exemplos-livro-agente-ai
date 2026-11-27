@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-007/capitulo-007-exemplo-19.py
 """doctor.py - verifica ferramentas do ambiente de desenvolvimento.
 
 Versão: 1.0.0 (Capítulo 6)

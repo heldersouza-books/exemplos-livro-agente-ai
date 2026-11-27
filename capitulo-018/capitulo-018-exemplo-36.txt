@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-018/capitulo-018-exemplo-36.txt
 Agent analisado: assistente de e-mail (projeto hipotético)
 [FAIL] R1: dados privados (read_inbox) + conteúdo não confiável (read_inbox, fetch_url) + saída externa (fetch_url, send_email): sem aprovação em: fetch_url, send_email
 [WARN] R3: fetch_url envia dados para fora sem aprovação humana

@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-020/capitulo-020-exemplo-33.dockerfile
 FROM python:3.11-slim
 WORKDIR /app
 COPY requirements.txt .

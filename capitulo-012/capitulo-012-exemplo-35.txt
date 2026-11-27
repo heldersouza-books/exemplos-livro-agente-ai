@@ -1,1 +1,2 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-012/capitulo-012-exemplo-35.txt
 [WARN] total: ~247 tokens de 600 (41%; aviso acima de 15%)

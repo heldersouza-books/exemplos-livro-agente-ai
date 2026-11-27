@@ -1,5 +1,13 @@
-{"steps": [
-  {"tool": "search_knowledge",
-   "args": {"query": "prazo reembolso", "top_k": 3},
-   "why": "find the refund deadline"}
-]}
+{
+  "steps": [
+    {
+      "tool": "search_knowledge",
+      "args": {
+        "query": "prazo reembolso",
+        "top_k": 3
+      },
+      "why": "find the refund deadline"
+    }
+  ],
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-016/capitulo-016-exemplo-01.json"
+}

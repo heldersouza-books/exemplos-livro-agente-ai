@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-020/capitulo-020-exemplo-08.py
         # Wall-clock limit (batch mode).
         if self.limits.max_seconds and (
             time.monotonic() - self.started_at >= self.limits.max_seconds

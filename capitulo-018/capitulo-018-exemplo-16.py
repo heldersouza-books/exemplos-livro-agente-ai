@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-018/capitulo-018-exemplo-16.py
 """Look for secrets in files, logs and workspaces (Chapter 17).
 
 Heuristic scanner. It reports where a secret-looking value is, never the

@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-004/capitulo-004-exemplo-20.py
 """model_probe.py - measure a local model served by Ollama.
 
 Python 3.11+, standard library only. Works on Windows, Linux and macOS.

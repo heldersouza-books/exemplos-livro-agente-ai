@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-019/capitulo-019-exemplo-17.py
 """Estimate the cost of one or more agent runs (Chapter 18).
 
 Reads the JSONL log(s), sums prompt and completion tokens, applies a price

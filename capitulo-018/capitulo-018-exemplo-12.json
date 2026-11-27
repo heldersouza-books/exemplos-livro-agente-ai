@@ -2,8 +2,21 @@
   "agent": "fw_agent.py (Cap. 16)",
   "sandbox": false,
   "tools": [
-    {"name": "list_files", "reads_private": true, "reads_untrusted": true},
-    {"name": "read_file", "reads_private": true, "reads_untrusted": true},
-    {"name": "create_note", "writes": true, "approval": true}
-  ]
+    {
+      "name": "list_files",
+      "reads_private": true,
+      "reads_untrusted": true
+    },
+    {
+      "name": "read_file",
+      "reads_private": true,
+      "reads_untrusted": true
+    },
+    {
+      "name": "create_note",
+      "writes": true,
+      "approval": true
+    }
+  ],
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-018/capitulo-018-exemplo-12.json"
 }

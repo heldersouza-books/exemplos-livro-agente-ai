@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-019/capitulo-019-exemplo-24.py
     if json_mode:
         payload = {"summaries": [
             {"id": s.case_id, "runs": s.runs,

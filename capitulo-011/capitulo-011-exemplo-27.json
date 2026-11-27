@@ -2,7 +2,12 @@
   "mcpServers": {
     "files": {
       "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-filesystem@[VERSÃO]", "CAMINHO_ABSOLUTO/cap10_mcp/workspace"]
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem@[VERSÃO]",
+        "CAMINHO_ABSOLUTO/cap10_mcp/workspace"
+      ]
     }
-  }
+  },
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-011/capitulo-011-exemplo-27.json"
 }

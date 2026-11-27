@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-017/capitulo-017-exemplo-15.py
 """Chapter 12 agent, migrated to a framework (PydanticAI).
 
 The framework runs the loop. Every safety control lives in guards.py,

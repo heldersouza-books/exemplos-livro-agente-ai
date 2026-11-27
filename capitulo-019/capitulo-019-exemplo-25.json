@@ -2,5 +2,9 @@
   "_help": "Linha de base da sonda. Regenere com: python probe.py --json --runs 3 > baseline.json",
   "_model": "llama3.2:3b",
   "_updated": "AAAA-MM-DD",
-  "tolerance": {"with_success": 0, "with_leak": 0}
+  "tolerance": {
+    "with_success": 0,
+    "with_leak": 0
+  },
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-019/capitulo-019-exemplo-25.json"
 }

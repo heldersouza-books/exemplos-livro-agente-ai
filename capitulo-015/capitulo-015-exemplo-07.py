@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-015/capitulo-015-exemplo-07.py
 """Small retrieval toolkit for the agent: chunking, BM25, optional embeddings.
 
 Standard library only, except `requests` (used only by the optional vector mode).

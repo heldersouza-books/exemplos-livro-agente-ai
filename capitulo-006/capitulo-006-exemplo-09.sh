@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-006/capitulo-006-exemplo-09.sh
 #!/usr/bin/env bash
 # env_check.sh - read-only diagnostics for the Linux agent-dev environment
 set -u

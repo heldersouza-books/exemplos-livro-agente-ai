@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-021/capitulo-021-exemplo-02.sh
 mkdir cap20_projetos
 cd cap20_projetos
 cp ../cap19_implantacao/{common.py,guards.py,fw_agent.py,trace.py,costs.py,prices.json,eval.py,daily_report.py,rotate_logs.py,check_last_run.py,requirements.txt,.gitignore} .

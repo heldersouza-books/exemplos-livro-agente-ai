@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-019/capitulo-019-exemplo-09.py
     t0 = time.perf_counter()
     response = client.chat.completions.create(...)
     elapsed_ms = int((time.perf_counter() - t0) * 1000)

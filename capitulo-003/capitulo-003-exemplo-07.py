@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-003/capitulo-003-exemplo-07.py
 """anatomy_agent.py - the parts of an agent, driven by a fake model.
 
 Python 3.11+, standard library only. Works on Windows, Linux and macOS.

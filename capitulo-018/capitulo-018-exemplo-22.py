@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-018/capitulo-018-exemplo-22.py
 """Create harmless test documents with planted instructions (Chapter 17).
 
 All data is invented. Use only in the fake workspace of this chapter.

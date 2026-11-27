@@ -1,1 +1,2 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-014/capitulo-014-exemplo-32.txt
 {"step": 1, "tool": "search_text", "args": {}, "status": "invalid", "result_chars": 58, "detail": "ERROR: invalid arguments: 'max_results' must be at most 50", "ts": "2025-03-10T12:05:10+00:00"}

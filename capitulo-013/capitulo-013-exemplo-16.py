@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-013/capitulo-013-exemplo-16.py
 """Offline tests for agent.py: no model and no network are needed."""
 import contextlib
 import io

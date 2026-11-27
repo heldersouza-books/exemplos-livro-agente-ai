@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-021/capitulo-021-exemplo-08.py
 """Tools for Project A: organize files from a source folder into categories.
 
 All paths are confined to AGENT_WORKSPACE. The only write tool is apply_plan,

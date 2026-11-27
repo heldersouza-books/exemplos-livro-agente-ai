@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-005/capitulo-005-exemplo-15.sh
 sudo apt update && sudo apt install -y python3 python3-venv git
 mkdir -p ~/projetos/cap01_toy_agent && cd ~/projetos/cap01_toy_agent
 # copie o arquivo do Windows (troque SEU_USUARIO pelo seu nome de usuário do Windows)

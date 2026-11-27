@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-020/capitulo-020-exemplo-18.py
 """Retention tool for the agent logs (Chapter 19).
 
 Keeps the newest N files or deletes files older than D days (whichever applies).

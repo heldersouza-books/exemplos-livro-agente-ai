@@ -1,1 +1,2 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-017/capitulo-017-exemplo-19.txt
 python fw_agent.py "Crie uma nota chamada resumo com duas linhas sobre o about.txt."

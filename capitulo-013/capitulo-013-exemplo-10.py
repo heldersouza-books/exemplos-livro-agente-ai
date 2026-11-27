@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-013/capitulo-013-exemplo-10.py
 """Create the invented demo data used in Chapter 12 (safe to delete)."""
 import sys
 from pathlib import Path

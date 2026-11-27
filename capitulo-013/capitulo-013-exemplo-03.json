@@ -1,1 +1,6 @@
-{"role": "tool", "tool_call_id": "call_1", "content": "Projeto Aurora ..."}
+{
+  "role": "tool",
+  "tool_call_id": "call_1",
+  "content": "Projeto Aurora ...",
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-013/capitulo-013-exemplo-03.json"
+}

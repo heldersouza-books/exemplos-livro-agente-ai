@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-008/capitulo-008-exemplo-12.txt
 # requirements.txt - runtime dependencies (minimum versions).
 # The base project uses only the standard library, so this file is empty on purpose.
 # From Chapter 12 on, each chapter adds its own lines, for example:

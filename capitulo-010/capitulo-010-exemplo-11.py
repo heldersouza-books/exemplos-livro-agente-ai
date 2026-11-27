@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-010/capitulo-010-exemplo-11.py
 #!/usr/bin/env python3
 """bench.py - compare local models on the same verifiable tasks (Chapter 9).
 

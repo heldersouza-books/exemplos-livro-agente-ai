@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-010/capitulo-010-exemplo-09.py
 #!/usr/bin/env python3
 """check_local.py - preflight check for the local agent of Chapter 9.
 

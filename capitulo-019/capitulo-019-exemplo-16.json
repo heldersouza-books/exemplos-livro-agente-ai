@@ -3,7 +3,15 @@
   "_source": "preencha com a fonte e a data",
   "_updated": "AAAA-MM-DD",
   "models": {
-    "llama3.2:3b": {"input_per_mtok": 0.0, "output_per_mtok": 0.0, "local": true},
-    "gpt-4o-mini-2024-07-18": {"input_per_mtok": 0.15, "output_per_mtok": 0.60}
-  }
+    "llama3.2:3b": {
+      "input_per_mtok": 0.0,
+      "output_per_mtok": 0.0,
+      "local": true
+    },
+    "gpt-4o-mini-2024-07-18": {
+      "input_per_mtok": 0.15,
+      "output_per_mtok": 0.6
+    }
+  },
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-019/capitulo-019-exemplo-16.json"
 }

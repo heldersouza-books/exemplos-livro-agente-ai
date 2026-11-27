@@ -1,1 +1,2 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-014/capitulo-014-exemplo-33.txt
 {"step": 2, "tool": "create_note", "args": {"name": "teste-negado", "text": "<35 chars>", "extension": "md"}, "status": "denied", "result_chars": 62, "detail": "DENIED: the user did not approve. Do not retry; tell the user.", "ts": "2025-03-10T12:07:55+00:00"}

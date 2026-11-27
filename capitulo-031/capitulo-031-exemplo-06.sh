@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-031/capitulo-031-exemplo-06.sh
 # Criar e ativar
 python3 -m venv .venv
 source .venv/bin/activate  # Linux/macOS

@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-020/capitulo-020-exemplo-30.py
 """Alert helper (Chapter 19).
 
 Reads the newest 'agent-*.jsonl' in a folder, checks the final 'end' record

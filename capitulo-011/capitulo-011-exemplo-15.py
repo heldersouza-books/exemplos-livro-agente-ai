@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-011/capitulo-011-exemplo-15.py
 #!/usr/bin/env python3
 """mcp_client_check.py - verify notes_server.py with a real MCP client (no AI model needed).
 

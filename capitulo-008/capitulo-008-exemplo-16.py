@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-008/capitulo-008-exemplo-16.py
 #!/usr/bin/env python3
 """check_env.py - read-only check of the book's standard project.
 

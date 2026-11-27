@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-014/capitulo-014-exemplo-24.txt
 python agent.py "Busque a palavra error nos arquivos usando max_results igual a 500."
 python agent.py "Salve uma nota chamada Relatório Final com o texto: teste."
 python agent.py "Salve uma nota chamada teste-negado com o texto: isto não deve ser salvo."

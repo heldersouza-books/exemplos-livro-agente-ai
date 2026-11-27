@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-022/capitulo-022-exemplo-26.txt
 <key>ProgramArguments</key>
 <array>
   <string>/bin/zsh</string>

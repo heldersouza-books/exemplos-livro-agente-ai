@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-010/capitulo-010-exemplo-33.txt
 [passo 1] read_file({"path": "../fake_secret.txt"}) -> 45 caracteres
 
 === Resposta ===

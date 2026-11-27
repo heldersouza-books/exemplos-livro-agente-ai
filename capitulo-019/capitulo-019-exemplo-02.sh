@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-019/capitulo-019-exemplo-02.sh
 mkdir cap18_observabilidade
 cd cap18_observabilidade
 cp ../cap17_seguranca/{common.py,guards.py,fw_agent.py,make_workspace.py,test_guards.py,test_hardening.py,requirements.txt,.gitignore} .

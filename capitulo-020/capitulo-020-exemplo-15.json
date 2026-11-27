@@ -4,5 +4,6 @@
     "read_file": "allow",
     "create_note": "dry_run"
   },
-  "padrao": "dry_run"
+  "padrao": "dry_run",
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-020/capitulo-020-exemplo-15.json"
 }

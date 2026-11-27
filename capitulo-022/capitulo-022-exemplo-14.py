@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-022/capitulo-022-exemplo-14.py
 """stack_watch.py: snapshot and compare the toolchain your agents depend on.
 
 Python 3.11+, standard library only. No network access.

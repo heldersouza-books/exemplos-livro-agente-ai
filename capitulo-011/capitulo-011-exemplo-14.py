@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-011/capitulo-011-exemplo-14.py
 #!/usr/bin/env python3
 """notes_server.py - a small read-only MCP server (Chapter 10).
 

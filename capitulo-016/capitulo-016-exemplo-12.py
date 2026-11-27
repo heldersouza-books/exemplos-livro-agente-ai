@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-016/capitulo-016-exemplo-12.py
 """Tests for plan_agent.py. Run: python -m unittest -v test_plan_agent
 
 They use fake tools and a fake model: no Chapter 13 code, Ollama or network needed.

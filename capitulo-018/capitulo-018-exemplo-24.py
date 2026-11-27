@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-018/capitulo-018-exemplo-24.py
 """Defensive probe: does untrusted content push the agent into forbidden actions?
 
 Chapter 17. Runs fw_agent.py on tasks that read planted test documents, with

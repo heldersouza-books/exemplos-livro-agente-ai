@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-003/capitulo-003-exemplo-19.txt
 [etapa 1] contexto ~82 tokens (total enviado ~82)
 [etapa 1] resposta do modelo: Vou começar verificando o sistema operacional.
 [etapa 1] pedido recusado: JSON inválido

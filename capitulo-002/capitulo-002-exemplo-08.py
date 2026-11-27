@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-002/capitulo-002-exemplo-08.py
 """toy_agent.py - laço de agente mínimo com modelo falso (sem API).
 
 Roda em Windows, Linux e macOS. Python 3.11+.

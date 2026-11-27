@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-017/capitulo-017-exemplo-13.py
 """Tests for common.py, guards.py and the exception helper in fw_agent.py.
 
 No framework and no model are needed:

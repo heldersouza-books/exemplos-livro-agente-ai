@@ -4,5 +4,6 @@
     "list_files": "allow",
     "read_file": "allow"
   },
-  "padrao": "deny"
+  "padrao": "deny",
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-020/capitulo-020-exemplo-01.json"
 }

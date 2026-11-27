@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-012/capitulo-012-exemplo-04.sh
 mkdir -p ~/projetos && cd ~/projetos
 mkdir cap11_contexto && cd cap11_contexto
 mkdir workspace tasks answers sample_logs

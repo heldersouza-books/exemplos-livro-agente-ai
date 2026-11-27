@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-008/capitulo-008-exemplo-33.dockerfile
 # Dockerfile - minimal image for the book's agents (Python 3.12)
 FROM python:3.12-slim
 

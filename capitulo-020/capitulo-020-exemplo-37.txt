@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-020/capitulo-020-exemplo-37.txt
 jan 01 08:00:12 host systemd[1234]: Starting Agent daily report (Cap. 19)...
 jan 01 08:00:15 host python[23456]: (saída do agent)
 jan 01 08:00:16 host systemd[1234]: agent-daily.service: Deactivated successfully.

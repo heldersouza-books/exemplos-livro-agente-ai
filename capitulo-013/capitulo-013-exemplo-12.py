@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-013/capitulo-013-exemplo-12.py
 """Minimal agent loop: one file, no framework, under 150 lines.
 
 Speaks the OpenAI-style "chat completions" format (cloud providers and Ollama).

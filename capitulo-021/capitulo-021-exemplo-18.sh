@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-021/capitulo-021-exemplo-18.sh
 mkdir -p workspace/logs_in
 cat > workspace/logs_in/auth.log <<'EOF'
 Jan 10 08:00:00 host sshd[1001]: Accepted password for alice from 10.0.0.1

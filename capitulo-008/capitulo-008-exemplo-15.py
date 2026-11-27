@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-008/capitulo-008-exemplo-15.py
 """ver.py — exibe cada passo do agente com cores e fallback sem cor.
 
 Versão: 1.0.0 (Capítulo 1)

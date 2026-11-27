@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-010/capitulo-010-exemplo-31.txt
 === Servidor ===
 [ OK ] ollama: respondendo em http://localhost:11434
 [ OK ] modelo: llama3.2:3b instalado

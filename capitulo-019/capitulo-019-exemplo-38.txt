@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-019/capitulo-019-exemplo-38.txt
 12:04:21.003  LLM     ok       prompt_tokens=842 completion_tokens=36 elapsed_ms=612
 12:04:21.615  TOOL    ok       list_files       {"path": "."}
 12:04:22.410  LLM     ok       prompt_tokens=1120 completion_tokens=22 elapsed_ms=503

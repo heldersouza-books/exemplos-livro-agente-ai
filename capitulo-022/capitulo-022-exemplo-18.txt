@@ -1,2 +1,3 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-022/capitulo-022-exemplo-18.txt
 pip list --outdated
 pip install --upgrade NOME_DO_PACOTE

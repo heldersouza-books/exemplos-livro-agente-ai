@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-012/capitulo-012-exemplo-36.txt
 === Citações em answers/good_answer.txt ===
 [ OK ] app.log:4: o trecho aparece na linha
 [ OK ] app.log:6: o trecho aparece na linha

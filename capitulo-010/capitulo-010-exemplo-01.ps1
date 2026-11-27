@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-010/capitulo-010-exemplo-01.ps1
 mkdir cap09_agent_local
 cd cap09_agent_local
 python -m venv .venv

@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-021/capitulo-021-exemplo-21.py
 """Build a small SQLite+embeddings index from Markdown and TXT files.
 
 Chunking: 800 characters, 100-character overlap. Embeddings via Ollama's HTTP

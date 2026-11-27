@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-029/capitulo-029-exemplo-01.txt
 ambiente_livro/
 |---- 00_front_matter.md          # Capa, direitos, agradecimentos
 |---- 01_capitulos/

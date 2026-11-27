@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-017/capitulo-017-exemplo-09.py
 """Shared helpers for the agent chapters (introduced in Chapter 16).
 
 Standard library only. Nothing in this file knows about any framework.

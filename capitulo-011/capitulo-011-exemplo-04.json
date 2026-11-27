@@ -2,7 +2,10 @@
   "mcpServers": {
     "notes": {
       "command": "/caminho/absoluto/.venv/bin/python",
-      "args": ["/caminho/absoluto/notes_server.py"]
+      "args": [
+        "/caminho/absoluto/notes_server.py"
+      ]
     }
-  }
+  },
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-011/capitulo-011-exemplo-04.json"
 }

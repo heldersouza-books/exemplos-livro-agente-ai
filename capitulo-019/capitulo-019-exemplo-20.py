@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-019/capitulo-019-exemplo-20.py
 """Run declarative evaluation cases against fw_agent.py (Chapter 18).
 
 For each case, start the agent as a subprocess with stdin closed (so writes are

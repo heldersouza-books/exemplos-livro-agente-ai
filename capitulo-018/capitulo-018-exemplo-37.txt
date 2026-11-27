@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-018/capitulo-018-exemplo-37.txt
 [WARN] workspace/.env:1 [key_assignment] <22 chars>
 [INFO] 4 arquivos lidos, 0 ignorados (binários, grandes ou ilegíveis).
 [FAIL] 1 possíveis segredos. O valor não é exibido de propósito.

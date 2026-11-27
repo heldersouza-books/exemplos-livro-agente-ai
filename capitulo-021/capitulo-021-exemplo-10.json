@@ -6,5 +6,6 @@
     "create_note": "deny",
     "apply_plan": "ask"
   },
-  "padrao": "deny"
+  "padrao": "deny",
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-021/capitulo-021-exemplo-10.json"
 }

@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-017/capitulo-017-exemplo-11.py
 """Create a small workspace with invented data (Chapter 16). Never overwrites."""
 import sys
 from pathlib import Path

@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-014/capitulo-014-exemplo-10.py
 """Chapter 13 agent: the Chapter 12 loop plus validated tools and approval.
 
 Same chat-completions format as Chapter 12 (cloud providers and Ollama).

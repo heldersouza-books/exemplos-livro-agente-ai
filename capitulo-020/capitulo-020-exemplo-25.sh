@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-020/capitulo-020-exemplo-25.sh
 cp com.exemplo.agent.daily.plist ~/Library/LaunchAgents/
 launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.exemplo.agent.daily.plist
 launchctl print gui/$(id -u)/com.exemplo.agent.daily | head -n 30

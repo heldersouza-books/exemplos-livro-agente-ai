@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-014/capitulo-014-exemplo-09.py
 """Tool registry for Chapter 13: typed schemas, validation, one write tool."""
 import os
 import re

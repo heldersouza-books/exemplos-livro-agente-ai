@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-035/capitulo-035-exemplo-09.py
 response = client.chat.completions.create(
     model=os.environ.get("LLM_MODEL", "gpt-4o-mini"),
     messages=[

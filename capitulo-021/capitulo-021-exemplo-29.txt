@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-021/capitulo-021-exemplo-29.txt
 [WRITE] Aplicar plano?
   mover  boleto.pdf   ->  arquivado/Documentos/
   mover  foto.jpg     ->  arquivado/Imagens/

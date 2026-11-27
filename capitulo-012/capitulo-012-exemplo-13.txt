@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-012/capitulo-012-exemplo-13.txt
 Há 4 erros no arquivo:
 - app.log:4 — "payment gateway timeout"
 - app.log:12 — "database connection lost"

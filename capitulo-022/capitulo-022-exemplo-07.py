@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-022/capitulo-022-exemplo-07.py
 """Single place that decides whether a write tool must ask the human.
 
 Modes come from the batch policy (Guard._policy_for):

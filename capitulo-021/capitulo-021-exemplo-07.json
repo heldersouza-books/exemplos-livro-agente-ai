@@ -1,9 +1,24 @@
 {
-  "destinos": ["Documentos", "Imagens", "Arquivos", "Revisar"],
+  "destinos": [
+    "Documentos",
+    "Imagens",
+    "Arquivos",
+    "Revisar"
+  ],
   "sugestoes_por_extensao": {
-    ".pdf": "Documentos", ".docx": "Documentos", ".odt": "Documentos",
-    ".txt": "Documentos", ".md": "Documentos",
-    ".jpg": "Imagens", ".jpeg": "Imagens", ".png": "Imagens", ".gif": "Imagens",
-    ".zip": "Arquivos", ".7z": "Arquivos", ".tar": "Arquivos", ".gz": "Arquivos"
-  }
+    ".pdf": "Documentos",
+    ".docx": "Documentos",
+    ".odt": "Documentos",
+    ".txt": "Documentos",
+    ".md": "Documentos",
+    ".jpg": "Imagens",
+    ".jpeg": "Imagens",
+    ".png": "Imagens",
+    ".gif": "Imagens",
+    ".zip": "Arquivos",
+    ".7z": "Arquivos",
+    ".tar": "Arquivos",
+    ".gz": "Arquivos"
+  },
+  "_github_source": "https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-021/capitulo-021-exemplo-07.json"
 }

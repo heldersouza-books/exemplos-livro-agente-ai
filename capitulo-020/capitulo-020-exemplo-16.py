@@ -1,3 +1,4 @@
+# GitHub: https://github.com/heldersouza-books/exemplos-livro-agente-ai/blob/main/capitulo-020/capitulo-020-exemplo-16.py
 """Daily report wrapper (Chapter 19).
 
 Reads env from --env-file, chooses a rotated log path and runs fw_agent in
